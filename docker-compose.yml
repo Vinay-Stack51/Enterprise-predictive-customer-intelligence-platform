@@ -1,0 +1,79 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-cx_platform}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+      POSTGRES_DB: ${POSTGRES_DB:-cx_platform_db}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-cx_platform}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - cx-platform-network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ENVIRONMENT: ${ENVIRONMENT:-production}
+      DEBUG: ${DEBUG:-false}
+      SECRET_KEY: ${SECRET_KEY:-change-this-to-a-random-64-character-secret-in-production}
+      ACCESS_TOKEN_EXPIRE_MINUTES: ${ACCESS_TOKEN_EXPIRE_MINUTES:-480}
+      REFRESH_TOKEN_EXPIRE_MINUTES: ${REFRESH_TOKEN_EXPIRE_MINUTES:-10080}
+      POSTGRES_USER: ${POSTGRES_USER:-cx_platform}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me}
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB:-cx_platform_db}
+      CORS_ORIGINS: '["http://localhost:5173", "http://localhost:80"]'
+      # Explicit absolute paths inside the container — overrides the
+      # local-dev default_factory path resolution in core/config.py,
+      # since the container's directory layout (backend contents
+      # copied to /app) differs from the local repo layout (backend/
+      # as a sibling of ml_artifacts/ and datasets/).
+      ML_ARTIFACTS_DIR: /app/ml_artifacts
+      DATASETS_DIR: /app/datasets
+      STT_MODEL_NAME: ${STT_MODEL_NAME:-openai/whisper-base}
+      STT_DEVICE: cpu
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      LOG_JSON: "true"
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./ml_artifacts:/app/ml_artifacts
+      - ./datasets:/app/datasets
+      - backend_uploads:/app/call_audio_uploads
+    networks:
+      - cx-platform-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+    networks:
+      - cx-platform-network
+
+networks:
+  cx-platform-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  backend_uploads:

@@ -1,0 +1,40 @@
+# Customer Churn Prediction model configuration.
+# A custom PyTorch MLP over customer-level relationship features.
+
+model_name: "churn_prediction"
+
+numeric_features:
+  - "tenure_months"
+  - "lifetime_value"
+  - "complaint_count_last_90_days"
+  - "avg_satisfaction_score"
+  - "escalation_count_last_90_days"
+  - "support_call_frequency"
+  - "days_since_last_interaction"
+  - "payment_delay_count"
+
+categorical_features:
+  - "account_tier"
+  - "contract_type"
+
+target: "churned"
+
+# --- Data ---
+raw_data_path: "datasets/churn_prediction/raw_churn_data.csv"
+processed_dir: "datasets/churn_prediction/processed"
+train_split: 0.8
+val_split: 0.1
+test_split: 0.1
+random_seed: 42
+
+# --- Model architecture ---
+hidden_dims: [64, 32]
+dropout: 0.3
+
+# --- Training ---
+batch_size: 64
+num_epochs: 30
+learning_rate: 1.0e-3
+weight_decay: 1.0e-5
+early_stopping_patience: 5
+device: "cpu"

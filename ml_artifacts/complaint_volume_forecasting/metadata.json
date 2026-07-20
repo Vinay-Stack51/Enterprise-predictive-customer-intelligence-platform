@@ -1,0 +1,13 @@
+{
+  "lookback_window": 14,
+  "input_size": 3,
+  "target": "complaint_count",
+  "train_days": 876,
+  "val_days": 109,
+  "test_days": 110,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "dropout": 0.2,
+  "best_val_rmse": 0.5541123320195827,
+  "trained_epochs": 29
+}

@@ -1,0 +1,38 @@
+# Resolution Time Prediction model configuration.
+# A custom PyTorch MLP regressor over structured call/agent features.
+
+model_name: "resolution_time_prediction"
+
+numeric_features:
+  - "emotion_intensity"
+  - "agent_seniority_months"
+  - "previous_interactions_count"
+  - "issue_complexity_score"
+
+categorical_features:
+  - "intent"
+  - "complaint_severity"
+  - "account_tier"
+  - "channel"
+
+target: "resolution_time_minutes"
+
+# --- Data ---
+raw_data_path: "datasets/resolution_time_prediction/raw_resolution_time_data.csv"
+processed_dir: "datasets/resolution_time_prediction/processed"
+train_split: 0.8
+val_split: 0.1
+test_split: 0.1
+random_seed: 42
+
+# --- Model architecture ---
+hidden_dims: [64, 32]
+dropout: 0.2
+
+# --- Training ---
+batch_size: 64
+num_epochs: 40
+learning_rate: 1.0e-3
+weight_decay: 1.0e-5
+early_stopping_patience: 6
+device: "cpu"

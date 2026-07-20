@@ -1,0 +1,25 @@
+{
+  "input_dim": 22,
+  "numeric_features": [
+    "tenure_months",
+    "lifetime_value",
+    "emotion_intensity",
+    "sentiment_score",
+    "call_duration_seconds",
+    "previous_escalations_count"
+  ],
+  "categorical_features": [
+    "account_tier",
+    "complaint_severity",
+    "intent",
+    "agent_seniority"
+  ],
+  "target": "escalated",
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "dropout": 0.3,
+  "best_val_auc": 0.7430045246856621,
+  "trained_epochs": 5
+}

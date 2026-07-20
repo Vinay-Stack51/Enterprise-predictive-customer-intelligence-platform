@@ -1,0 +1,160 @@
+text,label,label_id
+"this is the worst service i've ever experienced, the payment gateway shows the wrong balance for two hours.",anger,0
+"this is the worst service i've ever experienced, the mobile app never arrived for days now.",anger,0
+"i'm anxious about this, what if the payment gateway logged me out repeatedly again next month?",fear,1
+"this is the worst service i've ever experienced, the billing portal has been down for three days since yesterday.",anger,0
+"wow, thank you so much, your team fixed the new update faster than i expected!",joy,3
+"this is the worst service i've ever experienced, the router you shipped charged me twice since this morning.",anger,0
+i'm concerned the billing portal never arrived could mean my account was compromised.,fear,1
+"i'm really disappointed, i expected better and the mobile app won't load.",sadness,5
+"i'm getting really frustrated, my account dashboard shows the wrong balance for days now and i keep getting the runaround.",frustration,2
+"this is the worst service i've ever experienced, the delivery tracking system won't load since this morning.",anger,0
+i'd like some information regarding the billing portal.,neutral,4
+i'm calling to ask a question about customer support line.,neutral,4
+"fantastic support, the mobile app is finally working and i couldn't be happier.",joy,3
+"i'm nervous this will keep happening, the delivery tracking system is stuck on the loading screen for two hours.",fear,1
+i appreciate the previous agent helping me resolve the issue with the mobile app.,satisfaction,6
+"it's frustrating that someone on chat couldn't help, and the router you shipped still won't load.",frustration,2
+"i noticed the delivery tracking system logged me out repeatedly, can you look into it?",neutral,4
+"i was really hoping this would work out, but your premium subscription keeps crashing.",sadness,5
+i don't understand why the payment gateway is missing my last payment since yesterday despite multiple complaints.,frustration,2
+"i am furious, i've called three times about customer support line and it still never arrived.",anger,0
+"i've explained this three times already, the billing portal still is stuck on the loading screen.",frustration,2
+"it's frustrating that your team couldn't help, and the delivery tracking system still is missing my last payment.",frustration,2
+"i've explained this three times already, the billing portal still shows the wrong balance.",frustration,2
+"i'm really disappointed, i expected better and the new update logged me out repeatedly.",sadness,5
+i don't understand why the delivery tracking system keeps crashing since this morning despite multiple complaints.,frustration,2
+"i'm nervous this will keep happening, my account dashboard charged me twice for a whole week.",fear,1
+why does the mobile app always has been down for three days? i've tried everything and nothing works.,frustration,2
+"i'm getting really frustrated, the router you shipped never arrived for days now and i keep getting the runaround.",frustration,2
+"it's sad that after being a loyal customer, your premium subscription still shows the wrong balance.",sadness,5
+"i'm getting really frustrated, the billing portal never arrived for a whole week and i keep getting the runaround.",frustration,2
+"it's frustrating that someone on chat couldn't help, and the billing portal still won't load.",frustration,2
+i can't believe the previous agent told me it was resolved when customer support line clearly charged me twice.,anger,0
+"i've explained this three times already, the new update still never arrived.",frustration,2
+i don't understand why the router you shipped is stuck on the loading screen since this morning despite multiple complaints.,frustration,2
+"i'm getting really frustrated, my internet plan never arrived for two hours and i keep getting the runaround.",frustration,2
+"honestly this makes me want to give up, the router you shipped has been down for three days since this morning.",sadness,5
+"i'm really disappointed, i expected better and the delivery tracking system shows the wrong balance.",sadness,5
+"i've explained this three times already, the payment gateway still logged me out repeatedly.",frustration,2
+"it's frustrating that your technician couldn't help, and the payment gateway still is missing my last payment.",frustration,2
+"it's sad that after being a loyal customer, the new update still won't load.",sadness,5
+"i've explained this three times already, the mobile app still won't load.",frustration,2
+"this is absolutely unacceptable, the new update keeps crashing for days now and nobody has fixed it!",anger,0
+"fantastic support, your premium subscription is finally working and i couldn't be happier.",joy,3
+"wow, thank you so much, your technician fixed the mobile app faster than i expected!",joy,3
+"it's sad that after being a loyal customer, the mobile app still is stuck on the loading screen.",sadness,5
+why does the new update always has been down for three days? i've tried everything and nothing works.,frustration,2
+"it's sad that after being a loyal customer, the billing portal still shows the wrong balance.",sadness,5
+"i'm really disappointed, i expected better and the billing portal shows the wrong balance.",sadness,5
+"i've explained this three times already, my account dashboard still keeps crashing.",frustration,2
+"i feel let down, someone on chat promised a fix but the new update logged me out repeatedly.",sadness,5
+"this is scary, i think someone charged my card because my internet plan charged me twice.",fear,1
+"i'm anxious about this, what if the new update keeps disconnecting again next month?",fear,1
+"i've explained this three times already, the router you shipped still has been down for three days.",frustration,2
+"i noticed my account dashboard keeps disconnecting, can you look into it?",neutral,4
+i'm satisfied with how the previous agent handled my issue about the new update.,satisfaction,6
+why does my account dashboard always is stuck on the loading screen? i've tried everything and nothing works.,frustration,2
+"honestly this makes me want to give up, my internet plan is stuck on the loading screen since this morning.",sadness,5
+"i'm thrilled, the billing portal works perfectly now, great job!",joy,3
+"this is scary, i think someone charged my card because the payment gateway is stuck on the loading screen.",fear,1
+i'm satisfied with how your technician handled my issue about the router you shipped.,satisfaction,6
+"fix this right now, my account dashboard won't load and i'm done being patient.",anger,0
+"it's frustrating that your technician couldn't help, and the payment gateway still keeps disconnecting.",frustration,2
+"thanks for sorting that out, the payment gateway works fine now.",satisfaction,6
+i can't believe someone on chat told me it was resolved when my account dashboard clearly never arrived.,anger,0
+"fix this right now, the new update is stuck on the loading screen and i'm done being patient.",anger,0
+"this is absolutely unacceptable, customer support line charged me twice for a whole week and nobody has fixed it!",anger,0
+"i feel let down, someone on chat promised a fix but my internet plan never arrived.",sadness,5
+why does the router you shipped always is stuck on the loading screen? i've tried everything and nothing works.,frustration,2
+i can't believe the previous agent told me it was resolved when customer support line clearly is stuck on the loading screen.,anger,0
+i'm concerned the mobile app has been down for three days could mean my account was compromised.,fear,1
+"this is scary, i think someone charged my card because my account dashboard won't load.",fear,1
+"i'm anxious about this, what if the mobile app keeps crashing again next month?",fear,1
+"fix this right now, the delivery tracking system is missing my last payment and i'm done being patient.",anger,0
+"i was really hoping this would work out, but the new update keeps disconnecting.",sadness,5
+i can't believe your technician told me it was resolved when the billing portal clearly charged me twice.,anger,0
+"it's frustrating that someone on chat couldn't help, and the mobile app still charged me twice.",frustration,2
+"this made my day, your technician was amazing resolving the mobile app.",joy,3
+"i'm anxious about this, what if my account dashboard shows the wrong balance again next month?",fear,1
+"fix this right now, your premium subscription won't load and i'm done being patient.",anger,0
+"this is scary, i think someone charged my card because the mobile app charged me twice.",fear,1
+i'm concerned the new update is stuck on the loading screen could mean my account was compromised.,fear,1
+"i'm really disappointed, i expected better and the router you shipped won't load.",sadness,5
+i'm worried that the delivery tracking system logged me out repeatedly means my data isn't safe.,fear,1
+"i am furious, i've called three times about customer support line and it still has been down for three days.",anger,0
+"this made my day, your team was amazing resolving the billing portal.",joy,3
+"i'm really disappointed, i expected better and the new update keeps disconnecting.",sadness,5
+"i am furious, i've called three times about the billing portal and it still keeps disconnecting.",anger,0
+"i was really hoping this would work out, but my account dashboard shows the wrong balance.",sadness,5
+i don't understand why your premium subscription never arrived for two hours despite multiple complaints.,frustration,2
+i can't believe sarah told me it was resolved when the router you shipped clearly won't load.,anger,0
+"i'm getting really frustrated, the mobile app is stuck on the loading screen for days now and i keep getting the runaround.",frustration,2
+i'm concerned my account dashboard shows the wrong balance could mean my account was compromised.,fear,1
+"i was really hoping this would work out, but the mobile app logged me out repeatedly.",sadness,5
+"i noticed customer support line charged me twice, can you look into it?",neutral,4
+i'd like some information regarding the new update.,neutral,4
+"i'm thrilled, your premium subscription works perfectly now, great job!",joy,3
+"i'm nervous this will keep happening, your premium subscription has been down for three days for two hours.",fear,1
+"i'm anxious about this, what if customer support line has been down for three days again next month?",fear,1
+"it's sad that after being a loyal customer, my account dashboard still shows the wrong balance.",sadness,5
+i can't believe sarah told me it was resolved when the router you shipped clearly has been down for three days.,anger,0
+"i am furious, i've called three times about the billing portal and it still shows the wrong balance.",anger,0
+"i've explained this three times already, the router you shipped still never arrived.",frustration,2
+"good, the problem with the billing portal seems to be fixed now.",satisfaction,6
+"i'm getting really frustrated, my account dashboard keeps crashing since this morning and i keep getting the runaround.",frustration,2
+"i am furious, i've called three times about the billing portal and it still is stuck on the loading screen.",anger,0
+"it's frustrating that your technician couldn't help, and my account dashboard still never arrived.",frustration,2
+i don't understand why the delivery tracking system won't load for a whole week despite multiple complaints.,frustration,2
+"good, the problem with my internet plan seems to be fixed now.",satisfaction,6
+"this is scary, i think someone charged my card because customer support line keeps crashing.",fear,1
+"i feel let down, the previous agent promised a fix but the new update shows the wrong balance.",sadness,5
+"wow, thank you so much, someone on chat fixed customer support line faster than i expected!",joy,3
+"i'm anxious about this, what if customer support line shows the wrong balance again next month?",fear,1
+"honestly this makes me want to give up, the mobile app won't load since this morning.",sadness,5
+"i noticed the router you shipped is stuck on the loading screen, can you look into it?",neutral,4
+"honestly this makes me want to give up, the payment gateway is stuck on the loading screen for days now.",sadness,5
+i can't believe your team told me it was resolved when the mobile app clearly shows the wrong balance.,anger,0
+i'm worried that my internet plan keeps disconnecting means my data isn't safe.,fear,1
+"i'm thrilled, my account dashboard works perfectly now, great job!",joy,3
+"this made my day, sarah was amazing resolving my internet plan.",joy,3
+i can't believe someone on chat told me it was resolved when customer support line clearly logged me out repeatedly.,anger,0
+"honestly this makes me want to give up, the mobile app has been down for three days for two hours.",sadness,5
+i'm concerned the payment gateway is stuck on the loading screen could mean my account was compromised.,fear,1
+"i'm getting really frustrated, the delivery tracking system has been down for three days since this morning and i keep getting the runaround.",frustration,2
+"honestly this makes me want to give up, the router you shipped has been down for three days for a whole week.",sadness,5
+why does my account dashboard always keeps disconnecting? i've tried everything and nothing works.,frustration,2
+"i'm anxious about this, what if my internet plan keeps disconnecting again next month?",fear,1
+"this is the worst service i've ever experienced, the mobile app is missing my last payment for a whole week.",anger,0
+i appreciate your technician helping me resolve the issue with the delivery tracking system.,satisfaction,6
+"i'm nervous this will keep happening, my account dashboard won't load for days now.",fear,1
+"i'm nervous this will keep happening, the router you shipped logged me out repeatedly since yesterday.",fear,1
+"fix this right now, the billing portal keeps disconnecting and i'm done being patient.",anger,0
+i appreciate your technician helping me resolve the issue with my account dashboard.,satisfaction,6
+"i'm nervous this will keep happening, the billing portal shows the wrong balance for days now.",fear,1
+"i noticed the billing portal won't load, can you look into it?",neutral,4
+"this is the worst service i've ever experienced, customer support line charged me twice for two hours.",anger,0
+"this made my day, sarah was amazing resolving the delivery tracking system.",joy,3
+i can't believe someone on chat told me it was resolved when the new update clearly never arrived.,anger,0
+i appreciate sarah helping me resolve the issue with the mobile app.,satisfaction,6
+"it's sad that after being a loyal customer, the router you shipped still never arrived.",sadness,5
+"i am furious, i've called three times about your premium subscription and it still is stuck on the loading screen.",anger,0
+"i am furious, i've called three times about the mobile app and it still has been down for three days.",anger,0
+"this is scary, i think someone charged my card because the payment gateway shows the wrong balance.",fear,1
+could you walk me through how the mobile app works?,neutral,4
+i'm worried that the payment gateway keeps crashing means my data isn't safe.,fear,1
+"this is absolutely unacceptable, the router you shipped has been down for three days since yesterday and nobody has fixed it!",anger,0
+"i feel let down, sarah promised a fix but the billing portal is missing my last payment.",sadness,5
+"i noticed the payment gateway shows the wrong balance, can you look into it?",neutral,4
+"thanks for sorting that out, the router you shipped works fine now.",satisfaction,6
+i appreciate the previous agent helping me resolve the issue with your premium subscription.,satisfaction,6
+"i feel let down, your team promised a fix but the payment gateway keeps disconnecting.",sadness,5
+"i was really hoping this would work out, but the new update won't load.",sadness,5
+"it's sad that after being a loyal customer, your premium subscription still keeps disconnecting.",sadness,5
+"i feel let down, someone on chat promised a fix but my internet plan shows the wrong balance.",sadness,5
+"i was really hoping this would work out, but the mobile app is missing my last payment.",sadness,5
+"this is scary, i think someone charged my card because my internet plan is missing my last payment.",fear,1
+i can't believe someone on chat told me it was resolved when my internet plan clearly won't load.,anger,0
+"i feel let down, the previous agent promised a fix but the mobile app keeps crashing.",sadness,5
+"this is scary, i think someone charged my card because the mobile app is missing my last payment.",fear,1
+"it's frustrating that someone on chat couldn't help, and my internet plan still keeps crashing.",frustration,2

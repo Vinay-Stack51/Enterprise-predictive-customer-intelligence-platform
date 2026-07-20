@@ -1,0 +1,355 @@
+text,label,label_id
+the contract for my last delivery changed without my consent.,contract_terms,2
+the subscription stopped working within days of receiving it.,product_defect,4
+your representative promised a callback about my last delivery that never came.,communication_failure,1
+my order arrived at the wrong address entirely.,delivery_issue,3
+communication about the subscription has been extremely poor.,communication_failure,1
+i'm unhappy with how my order was handled this month.,service_quality,5
+your representative was rude to me while discussing my invoice.,staff_behavior,6
+i feel misled about the terms attached to the technician visit.,contract_terms,2
+the delivery for my invoice was significantly delayed again.,delivery_issue,3
+i'm unhappy with how my invoice was handled for days.,service_quality,5
+i never received any updates about my last delivery last week.,communication_failure,1
+my order did not meet the quality i was promised.,service_quality,5
+the overall quality of my last delivery has been poor for days.,service_quality,5
+i never received any updates about my last delivery twice now.,communication_failure,1
+customer service was rude to me while discussing my order.,staff_behavior,6
+the delivery for the technician visit was significantly delayed twice now.,delivery_issue,3
+i want to report poor conduct by customer service about the technician visit.,staff_behavior,6
+the contract for my invoice changed without my consent.,contract_terms,2
+i felt disrespected by customer service regarding my order.,staff_behavior,6
+i keep seeing duplicate charges on my last delivery.,billing_dispute,0
+i never received any updates about the subscription again.,communication_failure,1
+i never received any updates about the service this month.,communication_failure,1
+the overall quality of the technician visit has been poor this month.,service_quality,5
+i want to report poor conduct by the agent about the technician visit.,staff_behavior,6
+customer service was rude to me while discussing the service.,staff_behavior,6
+i was charged incorrectly on the technician visit again.,billing_dispute,0
+the overall quality of the service has been poor twice now.,service_quality,5
+the technician visit has a manufacturing defect i need fixed.,product_defect,4
+i feel misled about the terms attached to my invoice.,contract_terms,2
+the technician refused to help me resolve the technician visit.,staff_behavior,6
+the overall quality of the subscription has been poor for days.,service_quality,5
+customer service promised a callback about my invoice that never came.,communication_failure,1
+i'm unhappy with how the technician visit was handled twice now.,service_quality,5
+the overall quality of my order has been poor again.,service_quality,5
+the pricing for my invoice changed without notice again.,billing_dispute,0
+the pricing for my last delivery changed without notice twice now.,billing_dispute,0
+i never received any updates about my last delivery this month.,communication_failure,1
+i want to report poor conduct by your representative about my invoice.,staff_behavior,6
+customer service promised a callback about my last delivery that never came.,communication_failure,1
+my invoice arrived damaged and doesn't work properly.,product_defect,4
+the technician visit was delayed by over a week with no updates.,delivery_issue,3
+my order was delayed by over a week with no updates.,delivery_issue,3
+the technician was rude to me while discussing the service.,staff_behavior,6
+i was not told about the cancellation fees for my invoice.,contract_terms,2
+my last delivery has a manufacturing defect i need fixed.,product_defect,4
+i was charged incorrectly on the technician visit for days.,billing_dispute,0
+hidden clauses in my invoice's agreement were never disclosed.,contract_terms,2
+i felt disrespected by customer service regarding the service.,staff_behavior,6
+the pricing for my invoice changed without notice for days.,billing_dispute,0
+the delivery for my order was significantly delayed for days.,delivery_issue,3
+customer service was unprofessional when i called about my order.,staff_behavior,6
+i never received any updates about my order again.,communication_failure,1
+my invoice for my order doesn't match what i agreed to.,billing_dispute,0
+i expected much better service regarding the subscription.,service_quality,5
+customer service refused to help me resolve my invoice.,staff_behavior,6
+the pricing for the service changed without notice for days.,billing_dispute,0
+i felt disrespected by the agent regarding my last delivery.,staff_behavior,6
+i felt disrespected by the technician regarding my last delivery.,staff_behavior,6
+there's a defect with the technician visit that needs replacing.,product_defect,4
+the overall quality of the service has been poor again.,service_quality,5
+the contract for the technician visit changed without my consent.,contract_terms,2
+customer service was rude to me while discussing my invoice.,staff_behavior,6
+my last delivery never arrived even though it was marked as delivered.,delivery_issue,3
+i want to report poor conduct by the agent about the service.,staff_behavior,6
+i'm unhappy with how the subscription was handled twice now.,service_quality,5
+the overall quality of my order has been poor for days.,service_quality,5
+i was charged incorrectly on my last delivery again.,billing_dispute,0
+i felt disrespected by customer service regarding my invoice.,staff_behavior,6
+the delivery for the subscription was significantly delayed twice now.,delivery_issue,3
+customer service promised a callback about my order that never came.,communication_failure,1
+the agent promised a callback about my order that never came.,communication_failure,1
+there's a defect with my invoice that needs replacing.,product_defect,4
+nobody informed me about changes to the technician visit.,communication_failure,1
+i was charged incorrectly on my invoice this month.,billing_dispute,0
+i was charged incorrectly on my order last week.,billing_dispute,0
+the technician refused to help me resolve the service.,staff_behavior,6
+i felt disrespected by your representative regarding my last delivery.,staff_behavior,6
+i want to report poor conduct by the agent about the subscription.,staff_behavior,6
+i want to report poor conduct by customer service about my invoice.,staff_behavior,6
+your representative was rude to me while discussing my last delivery.,staff_behavior,6
+the pricing for my order changed without notice twice now.,billing_dispute,0
+i want to report poor conduct by the agent about my order.,staff_behavior,6
+i was never notified about the status of my order.,communication_failure,1
+the technician promised a callback about my invoice that never came.,communication_failure,1
+i was charged incorrectly on the technician visit this month.,billing_dispute,0
+the technician visit did not meet the quality i was promised.,service_quality,5
+i never received any updates about the service twice now.,communication_failure,1
+i felt disrespected by the agent regarding the technician visit.,staff_behavior,6
+i felt disrespected by your representative regarding the technician visit.,staff_behavior,6
+the agent promised a callback about the service that never came.,communication_failure,1
+customer service was rude to me while discussing my last delivery.,staff_behavior,6
+your representative was rude to me while discussing the subscription.,staff_behavior,6
+i'm unhappy with how the technician visit was handled for days.,service_quality,5
+the terms for the service were not explained clearly upfront.,contract_terms,2
+customer service was unprofessional when i called about the service.,staff_behavior,6
+i never received any updates about my invoice again.,communication_failure,1
+i'm unhappy with how the subscription was handled for days.,service_quality,5
+i was charged incorrectly on my invoice for days.,billing_dispute,0
+i was charged incorrectly on my order again.,billing_dispute,0
+the pricing for my invoice changed without notice last week.,billing_dispute,0
+the delivery for the subscription was significantly delayed again.,delivery_issue,3
+the overall quality of the service has been poor this month.,service_quality,5
+i never received any updates about my order last week.,communication_failure,1
+i was not told about the cancellation fees for the technician visit.,contract_terms,2
+customer service promised a callback about the subscription that never came.,communication_failure,1
+there's a defect with my order that needs replacing.,product_defect,4
+the technician was unprofessional when i called about my order.,staff_behavior,6
+i was charged incorrectly on the subscription again.,billing_dispute,0
+i expected much better service regarding my last delivery.,service_quality,5
+i never received any updates about my order this month.,communication_failure,1
+i never received any updates about the service for days.,communication_failure,1
+"there's a billing error with the service, i was overcharged.",billing_dispute,0
+i was never notified about the status of the subscription.,communication_failure,1
+the pricing for my last delivery changed without notice for days.,billing_dispute,0
+the delivery for my order was significantly delayed again.,delivery_issue,3
+i never received any updates about the service again.,communication_failure,1
+i felt disrespected by the technician regarding my order.,staff_behavior,6
+the pricing for the technician visit changed without notice twice now.,billing_dispute,0
+the overall quality of my order has been poor this month.,service_quality,5
+the agent refused to help me resolve the technician visit.,staff_behavior,6
+the agent refused to help me resolve my invoice.,staff_behavior,6
+hidden clauses in my last delivery's agreement were never disclosed.,contract_terms,2
+i feel misled about the terms attached to my order.,contract_terms,2
+the overall quality of the service has been poor last week.,service_quality,5
+the service standard for my last delivery has really dropped.,service_quality,5
+the overall quality of my order has been poor twice now.,service_quality,5
+your representative was unprofessional when i called about the subscription.,staff_behavior,6
+my invoice for my invoice doesn't match what i agreed to.,billing_dispute,0
+the subscription arrived at the wrong address entirely.,delivery_issue,3
+i want to report poor conduct by the technician about the service.,staff_behavior,6
+the technician visit arrived damaged and doesn't work properly.,product_defect,4
+your representative was unprofessional when i called about my invoice.,staff_behavior,6
+the technician promised a callback about the subscription that never came.,communication_failure,1
+the agent was rude to me while discussing the subscription.,staff_behavior,6
+the pricing for the technician visit changed without notice for days.,billing_dispute,0
+the pricing for my last delivery changed without notice last week.,billing_dispute,0
+the technician was unprofessional when i called about my invoice.,staff_behavior,6
+i keep seeing duplicate charges on the subscription.,billing_dispute,0
+communication about my order has been extremely poor.,communication_failure,1
+the overall quality of my order has been poor last week.,service_quality,5
+the service stopped working within days of receiving it.,product_defect,4
+i'm unhappy with how the subscription was handled last week.,service_quality,5
+i want to report poor conduct by the technician about the technician visit.,staff_behavior,6
+i was charged incorrectly on the service last week.,billing_dispute,0
+the agent was rude to me while discussing my order.,staff_behavior,6
+the agent promised a callback about my last delivery that never came.,communication_failure,1
+the technician was rude to me while discussing the subscription.,staff_behavior,6
+the technician was unprofessional when i called about the service.,staff_behavior,6
+customer service was unprofessional when i called about the technician visit.,staff_behavior,6
+i felt disrespected by customer service regarding my last delivery.,staff_behavior,6
+i was charged incorrectly on my order twice now.,billing_dispute,0
+the overall quality of my last delivery has been poor this month.,service_quality,5
+i was charged incorrectly on the service for days.,billing_dispute,0
+the delivery for my last delivery was significantly delayed this month.,delivery_issue,3
+customer service was unprofessional when i called about the subscription.,staff_behavior,6
+i received the wrong item for my order.,delivery_issue,3
+i was charged incorrectly on the subscription last week.,billing_dispute,0
+"there's a billing error with the technician visit, i was overcharged.",billing_dispute,0
+there's a defect with the service that needs replacing.,product_defect,4
+i'm unhappy with how the subscription was handled this month.,service_quality,5
+i was charged incorrectly on my order this month.,billing_dispute,0
+your representative refused to help me resolve the subscription.,staff_behavior,6
+hidden clauses in the technician visit's agreement were never disclosed.,contract_terms,2
+nobody informed me about changes to the service.,communication_failure,1
+the delivery for the service was significantly delayed this month.,delivery_issue,3
+the technician refused to help me resolve my order.,staff_behavior,6
+the subscription has a manufacturing defect i need fixed.,product_defect,4
+the agent refused to help me resolve my last delivery.,staff_behavior,6
+i want to report poor conduct by your representative about the service.,staff_behavior,6
+customer service was rude to me while discussing the technician visit.,staff_behavior,6
+i feel misled about the terms attached to the subscription.,contract_terms,2
+i was not told about the cancellation fees for the subscription.,contract_terms,2
+the overall quality of the technician visit has been poor twice now.,service_quality,5
+the service never arrived even though it was marked as delivered.,delivery_issue,3
+the pricing for my invoice changed without notice this month.,billing_dispute,0
+i received the wrong item for the technician visit.,delivery_issue,3
+communication about the technician visit has been extremely poor.,communication_failure,1
+the technician promised a callback about the technician visit that never came.,communication_failure,1
+i feel misled about the terms attached to my last delivery.,contract_terms,2
+the pricing for my order changed without notice this month.,billing_dispute,0
+there's a defect with my last delivery that needs replacing.,product_defect,4
+your representative refused to help me resolve the service.,staff_behavior,6
+the contract for the subscription changed without my consent.,contract_terms,2
+i never received any updates about the technician visit this month.,communication_failure,1
+the delivery for my invoice was significantly delayed this month.,delivery_issue,3
+i was charged incorrectly on my last delivery for days.,billing_dispute,0
+the agent was unprofessional when i called about my last delivery.,staff_behavior,6
+the agent refused to help me resolve my order.,staff_behavior,6
+i received the wrong item for the subscription.,delivery_issue,3
+the terms for the technician visit were not explained clearly upfront.,contract_terms,2
+the service standard for the subscription has really dropped.,service_quality,5
+my last delivery stopped working within days of receiving it.,product_defect,4
+i want to report poor conduct by customer service about my order.,staff_behavior,6
+the technician promised a callback about my last delivery that never came.,communication_failure,1
+the overall quality of my invoice has been poor twice now.,service_quality,5
+i received a faulty unit for my invoice.,product_defect,4
+i never received any updates about the subscription last week.,communication_failure,1
+my order stopped working within days of receiving it.,product_defect,4
+the agent refused to help me resolve the subscription.,staff_behavior,6
+the subscription never arrived even though it was marked as delivered.,delivery_issue,3
+communication about my last delivery has been extremely poor.,communication_failure,1
+customer service was rude to me while discussing the subscription.,staff_behavior,6
+hidden clauses in my order's agreement were never disclosed.,contract_terms,2
+the pricing for my order changed without notice last week.,billing_dispute,0
+nobody informed me about changes to my order.,communication_failure,1
+i'm unhappy with how my invoice was handled this month.,service_quality,5
+the technician was rude to me while discussing my last delivery.,staff_behavior,6
+i felt disrespected by the technician regarding my invoice.,staff_behavior,6
+i'm unhappy with how the service was handled twice now.,service_quality,5
+hidden clauses in the service's agreement were never disclosed.,contract_terms,2
+the agent promised a callback about the technician visit that never came.,communication_failure,1
+the technician visit never arrived even though it was marked as delivered.,delivery_issue,3
+the delivery for the technician visit was significantly delayed again.,delivery_issue,3
+the pricing for the service changed without notice again.,billing_dispute,0
+the pricing for the subscription changed without notice twice now.,billing_dispute,0
+the service arrived damaged and doesn't work properly.,product_defect,4
+i'm unhappy with how my order was handled last week.,service_quality,5
+i was charged incorrectly on my last delivery twice now.,billing_dispute,0
+i want to report poor conduct by the technician about the subscription.,staff_behavior,6
+the contract for my order changed without my consent.,contract_terms,2
+my order never arrived even though it was marked as delivered.,delivery_issue,3
+the agent refused to help me resolve the service.,staff_behavior,6
+my invoice never arrived even though it was marked as delivered.,delivery_issue,3
+the delivery for the service was significantly delayed again.,delivery_issue,3
+"there's a billing error with my order, i was overcharged.",billing_dispute,0
+the delivery for my last delivery was significantly delayed twice now.,delivery_issue,3
+the overall quality of the subscription has been poor twice now.,service_quality,5
+i never received any updates about my order for days.,communication_failure,1
+"there's a billing error with the subscription, i was overcharged.",billing_dispute,0
+i'm unhappy with how my last delivery was handled last week.,service_quality,5
+the delivery for my invoice was significantly delayed for days.,delivery_issue,3
+the agent was unprofessional when i called about the technician visit.,staff_behavior,6
+i'm unhappy with how my invoice was handled last week.,service_quality,5
+the agent was unprofessional when i called about the service.,staff_behavior,6
+i felt disrespected by the technician regarding the subscription.,staff_behavior,6
+i was not told about the cancellation fees for my last delivery.,contract_terms,2
+the terms for the subscription were not explained clearly upfront.,contract_terms,2
+the service standard for the service has really dropped.,service_quality,5
+the service was delayed by over a week with no updates.,delivery_issue,3
+the technician visit arrived at the wrong address entirely.,delivery_issue,3
+i received a faulty unit for my last delivery.,product_defect,4
+the pricing for the subscription changed without notice for days.,billing_dispute,0
+the subscription was delayed by over a week with no updates.,delivery_issue,3
+your representative promised a callback about my invoice that never came.,communication_failure,1
+the technician was unprofessional when i called about the technician visit.,staff_behavior,6
+the pricing for the service changed without notice twice now.,billing_dispute,0
+i want to report poor conduct by your representative about the subscription.,staff_behavior,6
+the agent was rude to me while discussing the technician visit.,staff_behavior,6
+the pricing for my order changed without notice again.,billing_dispute,0
+the overall quality of my invoice has been poor this month.,service_quality,5
+i'm unhappy with how the service was handled for days.,service_quality,5
+the terms for my invoice were not explained clearly upfront.,contract_terms,2
+your representative was rude to me while discussing the technician visit.,staff_behavior,6
+the pricing for my last delivery changed without notice again.,billing_dispute,0
+the delivery for the subscription was significantly delayed this month.,delivery_issue,3
+i felt disrespected by customer service regarding the subscription.,staff_behavior,6
+your representative was unprofessional when i called about the service.,staff_behavior,6
+your representative was rude to me while discussing the service.,staff_behavior,6
+the pricing for my invoice changed without notice twice now.,billing_dispute,0
+your representative was unprofessional when i called about the technician visit.,staff_behavior,6
+i'm unhappy with how the technician visit was handled this month.,service_quality,5
+your representative promised a callback about the technician visit that never came.,communication_failure,1
+the service standard for my invoice has really dropped.,service_quality,5
+the technician was rude to me while discussing my order.,staff_behavior,6
+your representative was rude to me while discussing my order.,staff_behavior,6
+the pricing for the technician visit changed without notice this month.,billing_dispute,0
+i received a faulty unit for the service.,product_defect,4
+customer service refused to help me resolve the technician visit.,staff_behavior,6
+i never received any updates about my invoice twice now.,communication_failure,1
+i was never notified about the status of my invoice.,communication_failure,1
+i want to report poor conduct by customer service about the subscription.,staff_behavior,6
+i keep seeing duplicate charges on my invoice.,billing_dispute,0
+my last delivery arrived damaged and doesn't work properly.,product_defect,4
+the agent was unprofessional when i called about my order.,staff_behavior,6
+i was charged incorrectly on my invoice again.,billing_dispute,0
+the overall quality of my invoice has been poor for days.,service_quality,5
+there's a defect with the subscription that needs replacing.,product_defect,4
+i received the wrong item for my invoice.,delivery_issue,3
+i want to report poor conduct by customer service about the service.,staff_behavior,6
+your representative was unprofessional when i called about my last delivery.,staff_behavior,6
+i keep seeing duplicate charges on my order.,billing_dispute,0
+i never received any updates about the technician visit again.,communication_failure,1
+the delivery for my order was significantly delayed this month.,delivery_issue,3
+my last delivery did not meet the quality i was promised.,service_quality,5
+i received a faulty unit for my order.,product_defect,4
+the delivery for the subscription was significantly delayed for days.,delivery_issue,3
+the overall quality of my invoice has been poor again.,service_quality,5
+i felt disrespected by the agent regarding my invoice.,staff_behavior,6
+i'm unhappy with how my last delivery was handled for days.,service_quality,5
+your representative promised a callback about the service that never came.,communication_failure,1
+i never received any updates about the subscription for days.,communication_failure,1
+my invoice has a manufacturing defect i need fixed.,product_defect,4
+i never received any updates about the service last week.,communication_failure,1
+i was not told about the cancellation fees for my order.,contract_terms,2
+i felt disrespected by the agent regarding the service.,staff_behavior,6
+i never received any updates about my last delivery again.,communication_failure,1
+i'm unhappy with how the service was handled this month.,service_quality,5
+nobody informed me about changes to my invoice.,communication_failure,1
+the overall quality of my last delivery has been poor twice now.,service_quality,5
+the pricing for my order changed without notice for days.,billing_dispute,0
+my invoice did not meet the quality i was promised.,service_quality,5
+i expected much better service regarding the service.,service_quality,5
+the technician refused to help me resolve my last delivery.,staff_behavior,6
+i never received any updates about the subscription this month.,communication_failure,1
+i was charged incorrectly on the subscription twice now.,billing_dispute,0
+i felt disrespected by the agent regarding my order.,staff_behavior,6
+the pricing for the service changed without notice last week.,billing_dispute,0
+i keep seeing duplicate charges on the technician visit.,billing_dispute,0
+my invoice was delayed by over a week with no updates.,delivery_issue,3
+the agent promised a callback about my invoice that never came.,communication_failure,1
+your representative refused to help me resolve my order.,staff_behavior,6
+i never received any updates about my invoice last week.,communication_failure,1
+i received the wrong item for the service.,delivery_issue,3
+i was charged incorrectly on my invoice last week.,billing_dispute,0
+the delivery for my last delivery was significantly delayed again.,delivery_issue,3
+the delivery for the service was significantly delayed last week.,delivery_issue,3
+the delivery for the subscription was significantly delayed last week.,delivery_issue,3
+the delivery for the technician visit was significantly delayed this month.,delivery_issue,3
+the overall quality of the technician visit has been poor last week.,service_quality,5
+the overall quality of my last delivery has been poor again.,service_quality,5
+the agent was rude to me while discussing my last delivery.,staff_behavior,6
+my invoice for my last delivery doesn't match what i agreed to.,billing_dispute,0
+the pricing for the subscription changed without notice again.,billing_dispute,0
+i'm unhappy with how the service was handled last week.,service_quality,5
+i was never notified about the status of the technician visit.,communication_failure,1
+i received the wrong item for my last delivery.,delivery_issue,3
+i felt disrespected by the agent regarding the subscription.,staff_behavior,6
+i'm unhappy with how the service was handled again.,service_quality,5
+the delivery for my invoice was significantly delayed last week.,delivery_issue,3
+the technician was rude to me while discussing the technician visit.,staff_behavior,6
+the agent was unprofessional when i called about the subscription.,staff_behavior,6
+customer service was unprofessional when i called about my invoice.,staff_behavior,6
+the overall quality of the service has been poor for days.,service_quality,5
+my invoice for the service doesn't match what i agreed to.,billing_dispute,0
+i'm unhappy with how my order was handled again.,service_quality,5
+i was charged incorrectly on the service again.,billing_dispute,0
+the overall quality of the technician visit has been poor again.,service_quality,5
+i'm unhappy with how the technician visit was handled last week.,service_quality,5
+i felt disrespected by your representative regarding my order.,staff_behavior,6
+nobody informed me about changes to my last delivery.,communication_failure,1
+i was charged incorrectly on the subscription this month.,billing_dispute,0
+customer service refused to help me resolve the service.,staff_behavior,6
+i'm unhappy with how my order was handled for days.,service_quality,5
+the technician visit stopped working within days of receiving it.,product_defect,4
+the overall quality of the technician visit has been poor for days.,service_quality,5
+the technician promised a callback about the service that never came.,communication_failure,1
+i was charged incorrectly on the technician visit last week.,billing_dispute,0
+communication about my invoice has been extremely poor.,communication_failure,1
+the subscription did not meet the quality i was promised.,service_quality,5
+the technician was unprofessional when i called about my last delivery.,staff_behavior,6
+i received a faulty unit for the subscription.,product_defect,4
+the agent promised a callback about the subscription that never came.,communication_failure,1
+my last delivery arrived at the wrong address entirely.,delivery_issue,3
+the delivery for the service was significantly delayed twice now.,delivery_issue,3

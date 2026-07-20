@@ -1,0 +1,24 @@
+{
+  "input_dim": 19,
+  "numeric_features": [
+    "emotion_intensity",
+    "sentiment_score",
+    "resolution_time_minutes",
+    "escalated",
+    "agent_seniority_months",
+    "previous_interactions_count"
+  ],
+  "categorical_features": [
+    "intent",
+    "complaint_severity",
+    "account_tier"
+  ],
+  "target": "satisfaction_score",
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "dropout": 0.2,
+  "best_val_rmse": 0.4020693517907486,
+  "trained_epochs": 28
+}

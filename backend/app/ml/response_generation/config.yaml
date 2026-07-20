@@ -1,0 +1,92 @@
+# Response Generation configuration.
+# Deterministic, curated templates selected by (intent, emotional tone,
+# severity) and filled with live prediction values. No generative model
+# is used here — this keeps customer-facing output controllable and
+# auditable, consistent with the platform's tech stack constraints.
+
+# Maps raw emotion labels (from emotion_detection) into 3 coarse tone
+# buckets used to select template variants.
+emotion_to_tone:
+  anger: distressed
+  frustration: distressed
+  sadness: distressed
+  fear: distressed
+  neutral: neutral
+  satisfaction: positive
+  joy: positive
+
+escalation_clause: " I've also flagged this to a senior specialist who will follow up with you directly to make sure it's fully resolved."
+
+severity_urgency_clause:
+  critical: " I understand this is urgent, and I'm prioritizing it right now."
+  high: " I recognize this needs prompt attention, and I'm on it."
+  medium: ""
+  low: ""
+
+templates:
+  billing_inquiry:
+    distressed:
+      - "I'm sorry for the confusion around your billing — let me look into this right away. I expect to have an answer for you within about {estimated_minutes} minutes."
+      - "I understand billing issues are stressful. I'm reviewing your account now and will clarify the charges within {estimated_minutes} minutes."
+    neutral:
+      - "Thanks for reaching out about your billing. I'll pull up your account details and should have an answer within {estimated_minutes} minutes."
+    positive:
+      - "Happy to help clarify your billing question! I'll have the details for you in about {estimated_minutes} minutes."
+
+  technical_support:
+    distressed:
+      - "I'm sorry you're running into technical trouble — that's frustrating. Let's get this fixed; I estimate about {estimated_minutes} minutes to resolve."
+      - "I hear you, technical issues can be really disruptive. I'm troubleshooting now and expect resolution in around {estimated_minutes} minutes."
+    neutral:
+      - "Thanks for the details on the technical issue. I'll walk through troubleshooting steps — this should take about {estimated_minutes} minutes."
+    positive:
+      - "Thanks for flagging this technical question! I'll get you sorted out in about {estimated_minutes} minutes."
+
+  cancellation_request:
+    distressed:
+      - "I'm sorry to hear you'd like to cancel, and I understand your frustration. I'll process this for you; it should take about {estimated_minutes} minutes."
+    neutral:
+      - "I can help with your cancellation request. This typically takes about {estimated_minutes} minutes to process."
+    positive:
+      - "I can take care of that cancellation for you — it'll take about {estimated_minutes} minutes to process."
+
+  refund_request:
+    distressed:
+      - "I'm sorry for the trouble — let's get your refund sorted. I expect this to be processed within {estimated_minutes} minutes."
+    neutral:
+      - "I'll get your refund request started. This usually takes about {estimated_minutes} minutes to process."
+    positive:
+      - "Happy to help with your refund — I'll have this processed in about {estimated_minutes} minutes."
+
+  account_access:
+    distressed:
+      - "I'm sorry you're locked out — that's frustrating. Let's get you back into your account; this should take about {estimated_minutes} minutes."
+    neutral:
+      - "I can help restore your account access. This should take about {estimated_minutes} minutes."
+    positive:
+      - "I'll get your account access sorted out in about {estimated_minutes} minutes."
+
+  general_inquiry:
+    distressed:
+      - "I hear your concerns, and I want to make sure you get clear answers. Let me pull that information together — about {estimated_minutes} minutes."
+    neutral:
+      - "Thanks for your question! I'll gather the information you need — about {estimated_minutes} minutes."
+    positive:
+      - "Great question — I'll have that information for you in about {estimated_minutes} minutes."
+
+  feature_request:
+    distressed:
+      - "I'm sorry the current experience isn't meeting your needs. I'll log this feature request with our product team right away."
+    neutral:
+      - "Thanks for the suggestion — I'll log this feature request with our product team."
+    positive:
+      - "Love this idea! I'll pass your feature request along to our product team."
+
+  complaint:
+    distressed:
+      - "I'm truly sorry for the experience you've had — that's not the standard we hold ourselves to. I'm escalating this internally and expect resolution within about {estimated_minutes} minutes."
+      - "I completely understand your frustration, and I apologize for what happened. I'm treating this as a priority and expect to resolve it within {estimated_minutes} minutes."
+    neutral:
+      - "Thank you for bringing this to our attention. I'm looking into it now and expect a resolution within about {estimated_minutes} minutes."
+    positive:
+      - "Thanks for the feedback — I'll make sure this is addressed within about {estimated_minutes} minutes."

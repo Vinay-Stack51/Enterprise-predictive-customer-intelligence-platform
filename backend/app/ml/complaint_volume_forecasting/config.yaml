@@ -1,0 +1,29 @@
+# Complaint Volume Forecasting model configuration.
+# A custom PyTorch LSTM sequence model over a sliding window of daily
+# complaint counts + calendar features.
+
+model_name: "complaint_volume_forecasting"
+
+lookback_window: 14      # number of past days used to predict the next day
+target: "complaint_count"
+
+# --- Data ---
+raw_data_path: "datasets/complaint_volume_forecasting/raw_complaint_volume_data.csv"
+processed_dir: "datasets/complaint_volume_forecasting/processed"
+train_ratio: 0.8   # time-ordered split — no shuffling/stratification
+val_ratio: 0.1
+test_ratio: 0.1
+
+# --- Model architecture ---
+input_size: 3            # complaint_count (scaled) + sin(day_of_week) + cos(day_of_week)
+hidden_size: 32
+num_layers: 2
+dropout: 0.2
+
+# --- Training ---
+batch_size: 32
+num_epochs: 60
+learning_rate: 1.0e-3
+weight_decay: 1.0e-5
+early_stopping_patience: 8
+device: "cpu"

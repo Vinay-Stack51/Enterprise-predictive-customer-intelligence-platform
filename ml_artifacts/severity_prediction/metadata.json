@@ -1,0 +1,30 @@
+{
+  "input_dim": 21,
+  "num_labels": 4,
+  "labels": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ],
+  "numeric_features": [
+    "emotion_intensity",
+    "sentiment_score",
+    "previous_complaints_count",
+    "previous_escalations_count",
+    "keyword_urgency_score"
+  ],
+  "categorical_features": [
+    "complaint_category",
+    "intent",
+    "account_tier"
+  ],
+  "target": "severity",
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "dropout": 0.3,
+  "best_val_f1": 0.5471700519111224,
+  "trained_epochs": 23
+}

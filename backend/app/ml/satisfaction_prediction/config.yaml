@@ -1,0 +1,39 @@
+# Customer Satisfaction Prediction model configuration.
+# A custom PyTorch MLP regressor predicting CSAT score (1.0-5.0).
+
+model_name: "satisfaction_prediction"
+
+numeric_features:
+  - "emotion_intensity"
+  - "sentiment_score"
+  - "resolution_time_minutes"
+  - "escalated"
+  - "agent_seniority_months"
+  - "previous_interactions_count"
+
+categorical_features:
+  - "intent"
+  - "complaint_severity"
+  - "account_tier"
+
+target: "satisfaction_score"
+
+# --- Data ---
+raw_data_path: "datasets/satisfaction_prediction/raw_satisfaction_data.csv"
+processed_dir: "datasets/satisfaction_prediction/processed"
+train_split: 0.8
+val_split: 0.1
+test_split: 0.1
+random_seed: 42
+
+# --- Model architecture ---
+hidden_dims: [64, 32]
+dropout: 0.2
+
+# --- Training ---
+batch_size: 64
+num_epochs: 40
+learning_rate: 1.0e-3
+weight_decay: 1.0e-5
+early_stopping_patience: 6
+device: "cpu"

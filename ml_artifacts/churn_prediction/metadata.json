@@ -1,0 +1,25 @@
+{
+  "input_dim": 14,
+  "numeric_features": [
+    "tenure_months",
+    "lifetime_value",
+    "complaint_count_last_90_days",
+    "avg_satisfaction_score",
+    "escalation_count_last_90_days",
+    "support_call_frequency",
+    "days_since_last_interaction",
+    "payment_delay_count"
+  ],
+  "categorical_features": [
+    "account_tier",
+    "contract_type"
+  ],
+  "target": "churned",
+  "hidden_dims": [
+    64,
+    32
+  ],
+  "dropout": 0.3,
+  "best_val_auc": 0.8288146279949559,
+  "trained_epochs": 11
+}

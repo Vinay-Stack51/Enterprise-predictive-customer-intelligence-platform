@@ -1,0 +1,11 @@
+# Speech-to-Text configuration.
+# Uses a pretrained Hugging Face Whisper checkpoint — no training required.
+
+model_name: "openai/whisper-base"
+device: "cpu"                # "cpu" or "cuda:0"
+chunk_length_s: 30            # process long audio in 30s chunks
+sampling_rate: 16000
+return_timestamps: false
+generate_kwargs:
+  language: "english"
+  task: "transcribe"

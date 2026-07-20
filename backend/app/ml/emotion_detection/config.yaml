@@ -1,0 +1,32 @@
+# Emotion Detection model configuration.
+
+model_name: "emotion_detection"
+base_transformer: "distilbert-base-uncased"   # HF Hub checkpoint used as the encoder backbone
+max_sequence_length: 64
+num_labels: 7
+labels:
+  - "anger"
+  - "frustration"
+  - "sadness"
+  - "fear"
+  - "neutral"
+  - "satisfaction"
+  - "joy"
+
+# --- Data ---
+raw_data_path: "datasets/emotion_detection/raw_emotion_data.csv"
+processed_dir: "datasets/emotion_detection/processed"
+train_split: 0.8
+val_split: 0.1
+test_split: 0.1
+random_seed: 42
+
+# --- Training ---
+batch_size: 16
+num_epochs: 4
+learning_rate: 2.0e-5
+weight_decay: 0.01
+warmup_ratio: 0.1
+max_grad_norm: 1.0
+early_stopping_patience: 2
+device: "cpu"   # "cpu" or "cuda:0"

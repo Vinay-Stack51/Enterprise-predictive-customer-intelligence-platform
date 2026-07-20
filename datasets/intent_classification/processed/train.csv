@@ -1,0 +1,428 @@
+text,label,label_id
+"i'm not happy with the mobile app, it hasn't worked well today.",complaint,3
+can you break down the fees on my account?,billing_inquiry,1
+i'd like to terminate my account as soon as possible.,cancellation_request,2
+can you help me cancel the router?,cancellation_request,2
+i forgot my password for my account.,account_access,0
+the service quality of my account has been poor last week.,complaint,3
+i need technical assistance setting up the last invoice.,technical_support,7
+can you explain the charges on the mobile app?,billing_inquiry,1
+i want to cancel the mobile app for the past billing cycle.,cancellation_request,2
+i have a question about the invoice for my order.,billing_inquiry,1
+i was overcharged for my subscription and want a refund.,refund_request,6
+i'd like a refund for my account for the past billing cycle.,refund_request,6
+i was overcharged for the mobile app and want a refund.,refund_request,6
+my account for my internet service got locked last week.,account_access,0
+can you break down the fees on my order?,billing_inquiry,1
+can i get my money back for my order?,refund_request,6
+please consider adding dark mode to my internet service.,feature_request,4
+please cancel my subscription to the last invoice.,cancellation_request,2
+i want to cancel my subscription last week.,cancellation_request,2
+can you add a new feature to the premium plan?,feature_request,4
+can you help me cancel my order?,cancellation_request,2
+what are the features included with the mobile app?,general_inquiry,5
+i wish my internet service had better integration options.,feature_request,4
+i have a question about the invoice for my account.,billing_inquiry,1
+can i get my money back for my internet service?,refund_request,6
+i want reimbursement for the premium plan.,refund_request,6
+why was i charged extra on the last invoice last week?,billing_inquiry,1
+"i'm not happy with my order, it hasn't worked well for the past billing cycle.",complaint,3
+"i'm not happy with the premium plan, it hasn't worked well today.",complaint,3
+i want to cancel the premium plan for the past billing cycle.,cancellation_request,2
+i'm disappointed with how the mobile app has performed this month.,complaint,3
+"i'm not happy with the mobile app, it hasn't worked well this month.",complaint,3
+"i can't log into the mobile app, can you help?",account_access,0
+"i'm not happy with my internet service, it hasn't worked well this month.",complaint,3
+it would be great if the mobile app supported more customization.,feature_request,4
+i have a question about the invoice for the last invoice.,billing_inquiry,1
+please consider adding dark mode to my account.,feature_request,4
+i'd like a refund for the mobile app this month.,refund_request,6
+i want to cancel the router today.,cancellation_request,2
+can you tell me more about my order?,general_inquiry,5
+my bill for my order seems higher than usual for the past billing cycle.,billing_inquiry,1
+please consider adding dark mode to my order.,feature_request,4
+can you help me fix an error with the premium plan?,technical_support,7
+i want to cancel my internet service this month.,cancellation_request,2
+please process a refund on the router.,refund_request,6
+my account for my order got locked today.,account_access,0
+my account for the premium plan got locked for the past billing cycle.,account_access,0
+the service quality of my internet service has been poor recently.,complaint,3
+i'm locked out of the last invoice and need help getting back in.,account_access,0
+i'd like to terminate my subscription as soon as possible.,cancellation_request,2
+i'm disappointed with how the last invoice has performed recently.,complaint,3
+can you help me cancel the premium plan?,cancellation_request,2
+the router keeps freezing and i don't know why.,technical_support,7
+why was i charged extra on my order for the past billing cycle?,billing_inquiry,1
+i'd like to terminate the mobile app as soon as possible.,cancellation_request,2
+can you tell me more about my internet service?,general_inquiry,5
+the service quality of the mobile app has been poor last week.,complaint,3
+i'm locked out of my internet service and need help getting back in.,account_access,0
+"i'm not happy with the router, it hasn't worked well recently.",complaint,3
+"i can't log into the router, can you help?",account_access,0
+i'd like a refund for the mobile app for the past billing cycle.,refund_request,6
+i want to cancel my account this month.,cancellation_request,2
+my order keeps freezing and i don't know why.,technical_support,7
+why was i charged extra on the last invoice this month?,billing_inquiry,1
+i'm disappointed with how my internet service has performed for the past billing cycle.,complaint,3
+i'm disappointed with how my account has performed for the past billing cycle.,complaint,3
+"the last invoice isn't working, can you help me troubleshoot?",technical_support,7
+the service quality of the mobile app has been poor today.,complaint,3
+could you provide some information on my order?,general_inquiry,5
+can you help me fix an error with the last invoice?,technical_support,7
+can you help me fix an error with the router?,technical_support,7
+my account for my order got locked for the past billing cycle.,account_access,0
+"i'm not happy with my subscription, it hasn't worked well last week.",complaint,3
+i have a general question about my internet service.,general_inquiry,5
+the service quality of my account has been poor for the past billing cycle.,complaint,3
+i have a question about the invoice for the premium plan.,billing_inquiry,1
+i'm disappointed with how the premium plan has performed for the past billing cycle.,complaint,3
+my bill for my account seems higher than usual recently.,billing_inquiry,1
+"i'm not happy with the premium plan, it hasn't worked well for the past billing cycle.",complaint,3
+i need technical assistance setting up my order.,technical_support,7
+please cancel my subscription to my account.,cancellation_request,2
+can you tell me more about the mobile app?,general_inquiry,5
+can i get my money back for my account?,refund_request,6
+i want reimbursement for my account.,refund_request,6
+i need to report an ongoing problem with my subscription.,complaint,3
+the service quality of my subscription has been poor for the past billing cycle.,complaint,3
+i want to cancel the premium plan recently.,cancellation_request,2
+it would be great if the premium plan supported more customization.,feature_request,4
+my bill for the mobile app seems higher than usual recently.,billing_inquiry,1
+why was i charged extra on my account for the past billing cycle?,billing_inquiry,1
+my account for my internet service got locked today.,account_access,0
+can you tell me more about the router?,general_inquiry,5
+my account for the mobile app got locked last week.,account_access,0
+the service quality of the router has been poor for the past billing cycle.,complaint,3
+"i'm not happy with the router, it hasn't worked well for the past billing cycle.",complaint,3
+my account keeps freezing and i don't know why.,technical_support,7
+i'd like a refund for my order this month.,refund_request,6
+can you break down the fees on the last invoice?,billing_inquiry,1
+i'm disappointed with how my order has performed last week.,complaint,3
+can you help me cancel the last invoice?,cancellation_request,2
+i'm locked out of the mobile app and need help getting back in.,account_access,0
+my bill for the last invoice seems higher than usual today.,billing_inquiry,1
+please consider adding dark mode to the premium plan.,feature_request,4
+my bill for my account seems higher than usual today.,billing_inquiry,1
+can you help me fix an error with my subscription?,technical_support,7
+it would be great if the last invoice supported more customization.,feature_request,4
+how does my subscription work exactly?,general_inquiry,5
+why was i charged extra on the mobile app this month?,billing_inquiry,1
+why was i charged extra on the router for the past billing cycle?,billing_inquiry,1
+the service quality of the mobile app has been poor for the past billing cycle.,complaint,3
+i want to file a complaint about my subscription.,complaint,3
+i'm disappointed with how the premium plan has performed recently.,complaint,3
+i'm disappointed with how my account has performed this month.,complaint,3
+i'm disappointed with how the last invoice has performed this month.,complaint,3
+how do i close the mobile app permanently?,cancellation_request,2
+how do i close the last invoice permanently?,cancellation_request,2
+my account for my account got locked recently.,account_access,0
+i want to cancel the last invoice today.,cancellation_request,2
+"i'm not happy with the last invoice, it hasn't worked well this month.",complaint,3
+the service quality of my order has been poor for the past billing cycle.,complaint,3
+i forgot my password for the mobile app.,account_access,0
+"i'm not happy with the router, it hasn't worked well last week.",complaint,3
+can you explain the charges on the router?,billing_inquiry,1
+my bill for the router seems higher than usual for the past billing cycle.,billing_inquiry,1
+my bill for the premium plan seems higher than usual for the past billing cycle.,billing_inquiry,1
+can you help me cancel the mobile app?,cancellation_request,2
+my bill for my subscription seems higher than usual for the past billing cycle.,billing_inquiry,1
+my bill for my internet service seems higher than usual last week.,billing_inquiry,1
+i'm disappointed with how my order has performed this month.,complaint,3
+my account for my subscription got locked this month.,account_access,0
+can you break down the fees on the mobile app?,billing_inquiry,1
+i'm locked out of the router and need help getting back in.,account_access,0
+"i'm not happy with the last invoice, it hasn't worked well for the past billing cycle.",complaint,3
+i want reimbursement for my subscription.,refund_request,6
+the service quality of the premium plan has been poor last week.,complaint,3
+i wish my account had better integration options.,feature_request,4
+the service quality of the last invoice has been poor last week.,complaint,3
+i want to cancel my order recently.,cancellation_request,2
+i have a general question about the mobile app.,general_inquiry,5
+i'd like a refund for the router this month.,refund_request,6
+"i can't log into my order, can you help?",account_access,0
+how does the last invoice work exactly?,general_inquiry,5
+"i'm not happy with my internet service, it hasn't worked well recently.",complaint,3
+the service quality of the premium plan has been poor for the past billing cycle.,complaint,3
+i forgot my password for my subscription.,account_access,0
+can you add a new feature to my account?,feature_request,4
+i was overcharged for my order and want a refund.,refund_request,6
+i have a question about the invoice for my subscription.,billing_inquiry,1
+my bill for the mobile app seems higher than usual for the past billing cycle.,billing_inquiry,1
+can you explain the charges on my account?,billing_inquiry,1
+please process a refund on my subscription.,refund_request,6
+i'd like a refund for my account recently.,refund_request,6
+why was i charged extra on my account today?,billing_inquiry,1
+i was overcharged for the router and want a refund.,refund_request,6
+please consider adding dark mode to my subscription.,feature_request,4
+can you add a new feature to the last invoice?,feature_request,4
+i'm having a technical issue with my internet service.,technical_support,7
+the service quality of the router has been poor this month.,complaint,3
+could you provide some information on the premium plan?,general_inquiry,5
+"i'm not happy with my subscription, it hasn't worked well today.",complaint,3
+my bill for the router seems higher than usual today.,billing_inquiry,1
+why was i charged extra on the mobile app for the past billing cycle?,billing_inquiry,1
+my account for the router got locked for the past billing cycle.,account_access,0
+could you provide some information on the router?,general_inquiry,5
+the service quality of the last invoice has been poor recently.,complaint,3
+the service quality of my subscription has been poor this month.,complaint,3
+i'm disappointed with how the mobile app has performed last week.,complaint,3
+i'd like a refund for my account this month.,refund_request,6
+the premium plan keeps freezing and i don't know why.,technical_support,7
+my account for the router got locked last week.,account_access,0
+i want reimbursement for my internet service.,refund_request,6
+could you provide some information on the mobile app?,general_inquiry,5
+i want to cancel the router this month.,cancellation_request,2
+please process a refund on my account.,refund_request,6
+i'd like a refund for the premium plan today.,refund_request,6
+i'm disappointed with how the premium plan has performed last week.,complaint,3
+my bill for the mobile app seems higher than usual last week.,billing_inquiry,1
+i'd like a refund for the premium plan this month.,refund_request,6
+why was i charged extra on my subscription today?,billing_inquiry,1
+i need technical assistance setting up the mobile app.,technical_support,7
+i wish the last invoice had better integration options.,feature_request,4
+"i'm not happy with my subscription, it hasn't worked well for the past billing cycle.",complaint,3
+can you help me fix an error with my order?,technical_support,7
+"i'm not happy with the premium plan, it hasn't worked well recently.",complaint,3
+i have a general question about the router.,general_inquiry,5
+my bill for the mobile app seems higher than usual this month.,billing_inquiry,1
+i need to reset access to my internet service.,account_access,0
+i'm having a technical issue with my account.,technical_support,7
+i'm disappointed with how the mobile app has performed for the past billing cycle.,complaint,3
+"i'm not happy with the premium plan, it hasn't worked well this month.",complaint,3
+my account for the premium plan got locked recently.,account_access,0
+i wish my order had better integration options.,feature_request,4
+i want to cancel the last invoice last week.,cancellation_request,2
+i have a question about the invoice for the router.,billing_inquiry,1
+i want to cancel the last invoice for the past billing cycle.,cancellation_request,2
+my bill for my subscription seems higher than usual today.,billing_inquiry,1
+my bill for my order seems higher than usual this month.,billing_inquiry,1
+can you help me cancel my account?,cancellation_request,2
+i'd love to see the router support offline mode.,feature_request,4
+i'd like a refund for the mobile app last week.,refund_request,6
+i'd love to see my order support offline mode.,feature_request,4
+why was i charged extra on the premium plan today?,billing_inquiry,1
+i want to file a complaint about the router.,complaint,3
+i'd like a refund for the premium plan last week.,refund_request,6
+i'm disappointed with how the last invoice has performed last week.,complaint,3
+it would be great if my subscription supported more customization.,feature_request,4
+i'd like a refund for my internet service recently.,refund_request,6
+it would be great if the router supported more customization.,feature_request,4
+my account for the last invoice got locked last week.,account_access,0
+my bill for my order seems higher than usual recently.,billing_inquiry,1
+the service quality of the premium plan has been poor today.,complaint,3
+my bill for my internet service seems higher than usual this month.,billing_inquiry,1
+i was overcharged for the last invoice and want a refund.,refund_request,6
+please cancel my subscription to the mobile app.,cancellation_request,2
+i want to cancel my subscription for the past billing cycle.,cancellation_request,2
+how does the premium plan work exactly?,general_inquiry,5
+why was i charged extra on my internet service today?,billing_inquiry,1
+i'm disappointed with how the premium plan has performed this month.,complaint,3
+can you explain the charges on the last invoice?,billing_inquiry,1
+i need to reset access to the premium plan.,account_access,0
+my account for my internet service got locked this month.,account_access,0
+i have a question about the invoice for the mobile app.,billing_inquiry,1
+i'm disappointed with how my account has performed last week.,complaint,3
+i'd like a refund for my order for the past billing cycle.,refund_request,6
+i'm locked out of my account and need help getting back in.,account_access,0
+i'm disappointed with how my subscription has performed this month.,complaint,3
+could you provide some information on the last invoice?,general_inquiry,5
+my account for my subscription got locked recently.,account_access,0
+please process a refund on the premium plan.,refund_request,6
+my bill for my subscription seems higher than usual recently.,billing_inquiry,1
+it would be great if my internet service supported more customization.,feature_request,4
+my bill for my internet service seems higher than usual for the past billing cycle.,billing_inquiry,1
+can you break down the fees on the router?,billing_inquiry,1
+i'd love to see my internet service support offline mode.,feature_request,4
+my bill for the premium plan seems higher than usual last week.,billing_inquiry,1
+the service quality of the premium plan has been poor this month.,complaint,3
+how does my order work exactly?,general_inquiry,5
+i'd like a refund for the mobile app recently.,refund_request,6
+i'd like a refund for my subscription this month.,refund_request,6
+please consider adding dark mode to the router.,feature_request,4
+i'm locked out of my subscription and need help getting back in.,account_access,0
+i was overcharged for the premium plan and want a refund.,refund_request,6
+my account for my subscription got locked today.,account_access,0
+my bill for my order seems higher than usual today.,billing_inquiry,1
+i'd like a refund for my order last week.,refund_request,6
+why was i charged extra on the mobile app today?,billing_inquiry,1
+i want to file a complaint about my account.,complaint,3
+i'm disappointed with how the router has performed last week.,complaint,3
+i want to file a complaint about the last invoice.,complaint,3
+i need to reset access to the last invoice.,account_access,0
+my bill for my internet service seems higher than usual today.,billing_inquiry,1
+"i'm not happy with my order, it hasn't worked well this month.",complaint,3
+what are the features included with my account?,general_inquiry,5
+i want to cancel my order for the past billing cycle.,cancellation_request,2
+i was overcharged for my internet service and want a refund.,refund_request,6
+why was i charged extra on my subscription for the past billing cycle?,billing_inquiry,1
+my bill for my account seems higher than usual this month.,billing_inquiry,1
+the service quality of my order has been poor this month.,complaint,3
+i'd like a refund for my account today.,refund_request,6
+why was i charged extra on my subscription recently?,billing_inquiry,1
+i'm having a technical issue with the last invoice.,technical_support,7
+"my order isn't working, can you help me troubleshoot?",technical_support,7
+i'd love to see the premium plan support offline mode.,feature_request,4
+can i get my money back for the mobile app?,refund_request,6
+why was i charged extra on my account this month?,billing_inquiry,1
+why was i charged extra on my account last week?,billing_inquiry,1
+i'd like a refund for my subscription for the past billing cycle.,refund_request,6
+i'm disappointed with how my account has performed recently.,complaint,3
+i have a general question about the premium plan.,general_inquiry,5
+my account for the router got locked recently.,account_access,0
+"i'm not happy with my account, it hasn't worked well last week.",complaint,3
+"i'm not happy with the last invoice, it hasn't worked well last week.",complaint,3
+my bill for the router seems higher than usual this month.,billing_inquiry,1
+"the mobile app isn't working, can you help me troubleshoot?",technical_support,7
+my account for the last invoice got locked for the past billing cycle.,account_access,0
+my account for the router got locked today.,account_access,0
+i'm disappointed with how the router has performed this month.,complaint,3
+please consider adding dark mode to the last invoice.,feature_request,4
+the service quality of my subscription has been poor recently.,complaint,3
+the service quality of the mobile app has been poor recently.,complaint,3
+i'd like a refund for my account last week.,refund_request,6
+i need to report an ongoing problem with my account.,complaint,3
+the service quality of the router has been poor last week.,complaint,3
+i'm locked out of the premium plan and need help getting back in.,account_access,0
+what are the features included with my internet service?,general_inquiry,5
+my account for my order got locked recently.,account_access,0
+i want to cancel my internet service for the past billing cycle.,cancellation_request,2
+i want reimbursement for the router.,refund_request,6
+can you help me fix an error with my internet service?,technical_support,7
+can you break down the fees on my internet service?,billing_inquiry,1
+it would be great if my account supported more customization.,feature_request,4
+i need technical assistance setting up the premium plan.,technical_support,7
+my account for my account got locked last week.,account_access,0
+how do i close the router permanently?,cancellation_request,2
+the service quality of my account has been poor this month.,complaint,3
+i'm disappointed with how my order has performed for the past billing cycle.,complaint,3
+i forgot my password for the premium plan.,account_access,0
+i'd like a refund for the mobile app today.,refund_request,6
+i'm disappointed with how my subscription has performed recently.,complaint,3
+my account for my internet service got locked for the past billing cycle.,account_access,0
+could you provide some information on my subscription?,general_inquiry,5
+i want to cancel my account for the past billing cycle.,cancellation_request,2
+"i can't log into my subscription, can you help?",account_access,0
+"my internet service isn't working, can you help me troubleshoot?",technical_support,7
+i forgot my password for the router.,account_access,0
+my account for the mobile app got locked today.,account_access,0
+please cancel my subscription to my internet service.,cancellation_request,2
+"i'm not happy with my account, it hasn't worked well today.",complaint,3
+i'd like to terminate the last invoice as soon as possible.,cancellation_request,2
+"i'm not happy with my internet service, it hasn't worked well today.",complaint,3
+please process a refund on my order.,refund_request,6
+the service quality of my account has been poor recently.,complaint,3
+i'm disappointed with how my account has performed today.,complaint,3
+why was i charged extra on the premium plan last week?,billing_inquiry,1
+how do i close my internet service permanently?,cancellation_request,2
+can you add a new feature to my order?,feature_request,4
+how does my account work exactly?,general_inquiry,5
+how does the mobile app work exactly?,general_inquiry,5
+i want to cancel my account last week.,cancellation_request,2
+what are the features included with the last invoice?,general_inquiry,5
+i forgot my password for my order.,account_access,0
+please process a refund on the mobile app.,refund_request,6
+i want to cancel my subscription today.,cancellation_request,2
+my bill for my internet service seems higher than usual recently.,billing_inquiry,1
+can you tell me more about my account?,general_inquiry,5
+"i'm not happy with the mobile app, it hasn't worked well last week.",complaint,3
+i'm disappointed with how the last invoice has performed for the past billing cycle.,complaint,3
+i'm locked out of my order and need help getting back in.,account_access,0
+i have a general question about my subscription.,general_inquiry,5
+i want to cancel the mobile app today.,cancellation_request,2
+why was i charged extra on the last invoice for the past billing cycle?,billing_inquiry,1
+what are the features included with my order?,general_inquiry,5
+the service quality of the last invoice has been poor today.,complaint,3
+i'm disappointed with how my order has performed today.,complaint,3
+i want reimbursement for my order.,refund_request,6
+how do i close the premium plan permanently?,cancellation_request,2
+can you explain the charges on my internet service?,billing_inquiry,1
+i'd like a refund for the premium plan for the past billing cycle.,refund_request,6
+can you help me fix an error with the mobile app?,technical_support,7
+the service quality of the router has been poor recently.,complaint,3
+can you explain the charges on the premium plan?,billing_inquiry,1
+can you help me cancel my subscription?,cancellation_request,2
+i want to cancel my order today.,cancellation_request,2
+i'm disappointed with how the router has performed today.,complaint,3
+i'm disappointed with how my subscription has performed today.,complaint,3
+i have a question about the invoice for my internet service.,billing_inquiry,1
+please consider adding dark mode to the mobile app.,feature_request,4
+i want to cancel my subscription this month.,cancellation_request,2
+i wish my subscription had better integration options.,feature_request,4
+"the premium plan isn't working, can you help me troubleshoot?",technical_support,7
+can you tell me more about the premium plan?,general_inquiry,5
+i want to cancel my internet service recently.,cancellation_request,2
+"my account isn't working, can you help me troubleshoot?",technical_support,7
+can you tell me more about my subscription?,general_inquiry,5
+i want to cancel my subscription recently.,cancellation_request,2
+"the router isn't working, can you help me troubleshoot?",technical_support,7
+can you help me cancel my internet service?,cancellation_request,2
+i forgot my password for the last invoice.,account_access,0
+my account for the mobile app got locked for the past billing cycle.,account_access,0
+"i'm not happy with the mobile app, it hasn't worked well recently.",complaint,3
+i was overcharged for my account and want a refund.,refund_request,6
+can you add a new feature to my internet service?,feature_request,4
+please cancel my subscription to my order.,cancellation_request,2
+i want to cancel the premium plan last week.,cancellation_request,2
+i want to cancel the last invoice this month.,cancellation_request,2
+i want to cancel my account recently.,cancellation_request,2
+my account for the last invoice got locked recently.,account_access,0
+i want to file a complaint about the premium plan.,complaint,3
+the service quality of my order has been poor today.,complaint,3
+why was i charged extra on the mobile app last week?,billing_inquiry,1
+i need to reset access to my order.,account_access,0
+my subscription keeps freezing and i don't know why.,technical_support,7
+"i'm not happy with my account, it hasn't worked well this month.",complaint,3
+i want to cancel the mobile app recently.,cancellation_request,2
+i have a general question about my order.,general_inquiry,5
+"i'm not happy with the last invoice, it hasn't worked well recently.",complaint,3
+the service quality of my subscription has been poor last week.,complaint,3
+i want to file a complaint about my order.,complaint,3
+please cancel my subscription to the router.,cancellation_request,2
+i want to cancel the router recently.,cancellation_request,2
+my bill for the last invoice seems higher than usual this month.,billing_inquiry,1
+the mobile app keeps freezing and i don't know why.,technical_support,7
+the service quality of my order has been poor recently.,complaint,3
+i need to reset access to my subscription.,account_access,0
+i want to cancel the router last week.,cancellation_request,2
+why was i charged extra on the mobile app recently?,billing_inquiry,1
+"i can't log into my internet service, can you help?",account_access,0
+why was i charged extra on the router this month?,billing_inquiry,1
+i'm having a technical issue with my order.,technical_support,7
+how do i close my account permanently?,cancellation_request,2
+i need to reset access to my account.,account_access,0
+i'd like a refund for my order recently.,refund_request,6
+my account for my account got locked this month.,account_access,0
+my bill for the last invoice seems higher than usual for the past billing cycle.,billing_inquiry,1
+can you break down the fees on the premium plan?,billing_inquiry,1
+can i get my money back for the premium plan?,refund_request,6
+please cancel my subscription to my subscription.,cancellation_request,2
+please process a refund on my internet service.,refund_request,6
+what are the features included with my subscription?,general_inquiry,5
+my account for the last invoice got locked today.,account_access,0
+i'd like a refund for my subscription today.,refund_request,6
+i'm disappointed with how my internet service has performed recently.,complaint,3
+"i'm not happy with my account, it hasn't worked well recently.",complaint,3
+i'd love to see my subscription support offline mode.,feature_request,4
+the service quality of the mobile app has been poor this month.,complaint,3
+can you explain the charges on my subscription?,billing_inquiry,1
+i need technical assistance setting up my internet service.,technical_support,7
+"i'm not happy with the mobile app, it hasn't worked well for the past billing cycle.",complaint,3
+my internet service keeps freezing and i don't know why.,technical_support,7
+why was i charged extra on the last invoice today?,billing_inquiry,1
+i want to cancel my order this month.,cancellation_request,2
+my account for my account got locked today.,account_access,0
+"i'm not happy with my order, it hasn't worked well recently.",complaint,3
+i need technical assistance setting up my subscription.,technical_support,7
+what are the features included with the premium plan?,general_inquiry,5
+i need technical assistance setting up my account.,technical_support,7
+i want reimbursement for the last invoice.,refund_request,6
+my bill for the router seems higher than usual last week.,billing_inquiry,1
+my bill for the router seems higher than usual recently.,billing_inquiry,1
+i'd like a refund for the router last week.,refund_request,6
+i'm disappointed with how the last invoice has performed today.,complaint,3
+it would be great if my order supported more customization.,feature_request,4
+i'd like a refund for my order today.,refund_request,6
+can i get my money back for the last invoice?,refund_request,6
+i want to file a complaint about the mobile app.,complaint,3
+can you add a new feature to my subscription?,feature_request,4
+my account for the mobile app got locked this month.,account_access,0
