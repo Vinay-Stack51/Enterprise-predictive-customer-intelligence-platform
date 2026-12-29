@@ -10,6 +10,13 @@ from app.models.complaint import Complaint
 from app.models.customer import Customer
 from app.models.dashboard_snapshot import DashboardSnapshot
 from app.models.prediction import Prediction
+from app.models.product_analytics import (
+    ProductEvent,
+    ProductFeatureUsage,
+    ProductFeedback,
+    ProductSession,
+    ProductUser,
+)
 from app.models.transcript import Transcript
 from app.models.user import User
 
@@ -20,6 +27,11 @@ __all__ = [
     "Customer",
     "DashboardSnapshot",
     "Prediction",
+    "ProductEvent",
+    "ProductFeatureUsage",
+    "ProductFeedback",
+    "ProductSession",
+    "ProductUser",
     "Transcript",
     "User",
 ]

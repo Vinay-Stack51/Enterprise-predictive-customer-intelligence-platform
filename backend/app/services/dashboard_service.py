@@ -13,7 +13,7 @@ schedule instead of computed per-request.
 from __future__ import annotations
 
 from collections import defaultdict
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from typing import Any
 
 from sqlalchemy import select
@@ -122,8 +122,21 @@ class DashboardService:
                 satisfaction_scores = [p["predicted_score"] for p in satisfaction_preds]
 
             avg_satisfaction = sum(satisfaction_scores) / len(satisfaction_scores) if satisfaction_scores else 3.5
-            last_call_date = max((c.created_at for c in calls), default=None)
-            days_since_last_interaction = (datetime.utcnow() - last_call_date).days if last_call_date else 90
+            last_call_date = max(
+                (
+                    c.created_at.replace(tzinfo=timezone.utc)
+                    if c.created_at.tzinfo is None
+                    else c.created_at.astimezone(timezone.utc)
+                    for c in calls
+                    if c.created_at is not None
+                ),
+                default=None,
+            )
+            days_since_last_interaction = (
+                max(0, (datetime.now(timezone.utc) - last_call_date).days)
+                if last_call_date
+                else 90
+            )
 
             churn_result = churn_prediction_model.predict(
                 {

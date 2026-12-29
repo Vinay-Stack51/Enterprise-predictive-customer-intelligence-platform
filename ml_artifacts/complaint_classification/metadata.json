@@ -1,0 +1,15 @@
+{
+  "model_name": "complaint_classification",
+  "model_source": "tfidf_logreg_nlp",
+  "labels": [
+    "billing_dispute",
+    "communication_failure",
+    "contract_terms",
+    "delivery_issue",
+    "product_defect",
+    "service_quality",
+    "staff_behavior"
+  ],
+  "num_labels": 7,
+  "note": "Real TF-IDF + LogisticRegression model trained on datasets/complaint_classification/processed/. Automatically superseded if DistilBERT model.pt is trained."
+}

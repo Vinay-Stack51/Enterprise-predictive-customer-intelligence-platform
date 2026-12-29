@@ -15,8 +15,10 @@ from app.api.v1.endpoints import (
     customers,
     dashboard_agent,
     dashboard_manager,
+    intelligence,
     pipeline,
     predictions,
+    product_analytics,
     transcripts,
     users,
 )
@@ -33,3 +35,5 @@ api_router.include_router(pipeline.router)
 api_router.include_router(predictions.router)
 api_router.include_router(dashboard_agent.router)
 api_router.include_router(dashboard_manager.router)
+api_router.include_router(intelligence.router)
+api_router.include_router(product_analytics.router)

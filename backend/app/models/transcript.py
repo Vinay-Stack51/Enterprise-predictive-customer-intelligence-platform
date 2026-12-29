@@ -1,17 +1,16 @@
 """Transcript ORM model — speech-to-text output for a call."""
 
 from sqlalchemy import Column, Float, ForeignKey, Text
-from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import relationship
 
-from app.db.base import Base, TimestampMixin, UUIDPrimaryKeyMixin
+from app.db.base import GUID, Base, TimestampMixin, UUIDPrimaryKeyMixin
 
 
 class Transcript(Base, UUIDPrimaryKeyMixin, TimestampMixin):
     __tablename__ = "transcripts"
 
     call_id = Column(
-        UUID(as_uuid=True),
+        GUID(),
         ForeignKey("calls.id", ondelete="CASCADE"),
         nullable=False,
         index=True,

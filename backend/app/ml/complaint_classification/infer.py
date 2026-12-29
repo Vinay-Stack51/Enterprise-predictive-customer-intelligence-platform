@@ -1,11 +1,10 @@
 """
 Inference wrapper for the complaint classification model.
 
-Implements `BaseInferenceModel`. Lazily loads fine-tuned weights,
-tokenizer, and label encoder once per process, and exposes `predict`
-returning the predicted complaint category, full probability
-distribution, and confidence score. The `label` output maps directly
-to `Complaint.category` in the database schema.
+Automatically prefers the fine-tuned DistilBERT transformer checkpoint
+(`model.pt`) when present, and otherwise loads the locally trained
+TF-IDF + LogisticRegression NLP pipeline (`nlp_pipeline.joblib`) built
+on `datasets/complaint_classification/processed/`.
 """
 
 from pathlib import Path
@@ -14,7 +13,6 @@ from typing import Any
 import torch
 import torch.nn.functional as F
 import yaml
-from transformers import AutoTokenizer
 
 from app.core.logging import get_logger
 from app.ml.common.artifact_store import ArtifactStore
@@ -28,13 +26,15 @@ _CONFIG_PATH = Path(__file__).parent / "config.yaml"
 
 
 class ComplaintClassificationModel(BaseInferenceModel):
-    """Lazy-loaded fine-tuned transformer classifier for complaint category classification."""
+    """Lazy-loaded complaint classifier (DistilBERT or TF-IDF + LogisticRegression)."""
 
     def __init__(self) -> None:
         self.config: dict[str, Any] = {}
         self.model = None
         self.tokenizer = None
+        self.nlp_pipeline = None
         self.label_encoder = None
+        self.model_source: str = "unloaded"
         self.device = torch.device("cpu")
 
     def _load_config(self) -> dict:
@@ -44,56 +44,70 @@ class ComplaintClassificationModel(BaseInferenceModel):
     def load(self) -> None:
         self.config = self._load_config()
         store = ArtifactStore(self.config["model_name"])
-        metadata = store.load_metadata()
-        base_transformer = metadata.get("base_transformer", self.config["base_transformer"])
-        num_labels = metadata.get("num_labels", self.config["num_labels"])
+        nlp_path = store.base_dir / "nlp_pipeline.joblib"
 
-        logger.info("Loading complaint classification model", extra={"base_transformer": base_transformer})
+        if store.weights_path.exists():
+            from transformers import AutoTokenizer
 
-        self.tokenizer = AutoTokenizer.from_pretrained(base_transformer)
-        self.model = build_model(base_transformer, num_labels)
-        self.model.load_state_dict(store.load_torch_state(map_location="cpu"))
-        self.model.to(self.device)
-        self.model.eval()
-        self.label_encoder = store.load_object(store.label_encoder_path)
+            metadata = store.load_metadata()
+            base_transformer = metadata.get("base_transformer", self.config["base_transformer"])
+            num_labels = metadata.get("num_labels", self.config["num_labels"])
+            logger.info("Loading complaint classification transformer", extra={"base_transformer": base_transformer})
+            self.tokenizer = AutoTokenizer.from_pretrained(base_transformer)
+            self.model = build_model(base_transformer, num_labels)
+            self.model.load_state_dict(store.load_torch_state(map_location="cpu"))
+            self.model.to(self.device)
+            self.model.eval()
+            self.label_encoder = store.load_object(store.label_encoder_path)
+            self.model_source = "distilbert_transformer"
+            logger.info("Complaint classification transformer loaded successfully")
+            return
 
-        logger.info("Complaint classification model loaded successfully")
+        if nlp_path.exists():
+            logger.info("Loading complaint classification TF-IDF + LogisticRegression pipeline")
+            self.nlp_pipeline = store.load_object(nlp_path)
+            self.label_encoder = store.load_object(store.label_encoder_path)
+            self.model_source = "tfidf_logreg_nlp"
+            logger.info("Complaint classification NLP pipeline loaded successfully")
+            return
+
+        raise FileNotFoundError(
+            f"No trained artifacts found for '{self.config['model_name']}' in {store.base_dir}. "
+            "Run `python -m app.ml.train_nlp_baselines` or `python -m app.ml.complaint_classification.train`."
+        )
 
     def predict(self, text: str, **kwargs: Any) -> dict[str, Any]:
-        """
-        Predict the complaint category for a piece of customer text.
-
-        Returns:
-            dict with keys: `label`, `confidence`, `probabilities` (per-class dict).
-        """
         self.ensure_loaded()
-
         cleaned = clean_text(text)
-        max_length = self.config.get("max_sequence_length", 64)
-        encoding = self.tokenizer(
-            cleaned,
-            truncation=True,
-            padding="max_length",
-            max_length=max_length,
-            return_tensors="pt",
-        ).to(self.device)
 
-        with torch.no_grad():
-            outputs = self.model(**encoding)
-            probs = F.softmax(outputs.logits, dim=-1).squeeze(0).cpu().numpy()
+        if self.model_source == "tfidf_logreg_nlp":
+            probs = self.nlp_pipeline.predict_proba([cleaned])[0]
+        else:
+            max_length = self.config.get("max_sequence_length", 64)
+            encoding = self.tokenizer(
+                cleaned,
+                truncation=True,
+                padding="max_length",
+                max_length=max_length,
+                return_tensors="pt",
+            ).to(self.device)
+            with torch.no_grad():
+                outputs = self.model(**encoding)
+                probs = F.softmax(outputs.logits, dim=-1).squeeze(0).cpu().numpy()
 
         predicted_idx = int(probs.argmax())
-        predicted_label = self.label_encoder.inverse_transform([predicted_idx])[0]
+        predicted_label = str(self.label_encoder.inverse_transform([predicted_idx])[0])
         probabilities = {
-            label: float(probs[i]) for i, label in enumerate(self.label_encoder.classes_)
+            str(label): round(float(probs[i]), 4)
+            for i, label in enumerate(self.label_encoder.classes_)
         }
 
         return {
             "label": predicted_label,
-            "confidence": float(probs[predicted_idx]),
+            "confidence": round(float(probs[predicted_idx]), 4),
             "probabilities": probabilities,
+            "model_source": self.model_source,
         }
 
 
-# Module-level singleton so weights are loaded once per process.
 complaint_classification_model = ComplaintClassificationModel()

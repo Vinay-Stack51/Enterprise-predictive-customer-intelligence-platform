@@ -59,10 +59,31 @@ async def app_exception_handler(request: Request, exc: AppException) -> JSONResp
     return JSONResponse(status_code=exc.status_code, content={"detail": exc.detail})
 
 
+@app.exception_handler(Exception)
+async def unhandled_exception_handler(request: Request, exc: Exception) -> JSONResponse:
+    """Avoid leaking stack traces or internal secrets in unhandled errors."""
+    logger.error(
+        "Unhandled server exception",
+        extra={"path": request.url.path, "error_type": type(exc).__name__},
+        exc_info=True,
+    )
+    return JSONResponse(
+        status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+        content={"detail": "An unexpected internal error occurred. Please try again later."},
+    )
+
+
 @app.get("/health", tags=["health"])
-def health_check() -> dict[str, str]:
-    """Simple liveness probe used by Docker healthchecks and monitoring."""
-    return {"status": "ok", "environment": settings.ENVIRONMENT}
+def health_check() -> dict[str, object]:
+    """Liveness and database readiness probe."""
+    from app.db.session import check_db_connection
+
+    db_status = check_db_connection()
+    return {
+        "status": "ok" if db_status["connected"] else "degraded",
+        "environment": settings.ENVIRONMENT,
+        "database": db_status,
+    }
 
 
 app.include_router(api_router, prefix=settings.API_V1_PREFIX)

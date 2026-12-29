@@ -12,11 +12,10 @@ a composite index on (call_id, prediction_type).
 """
 
 from sqlalchemy import Column, Float, ForeignKey, Index
-from sqlalchemy.dialects.postgresql import JSONB, UUID
 from sqlalchemy.orm import relationship
 
 from app.core.constants import PredictionType
-from app.db.base import Base, TimestampMixin, UUIDPrimaryKeyMixin, pg_enum
+from app.db.base import GUID, Base, JSONType, TimestampMixin, UUIDPrimaryKeyMixin, pg_enum
 
 
 class Prediction(Base, UUIDPrimaryKeyMixin, TimestampMixin):
@@ -26,7 +25,7 @@ class Prediction(Base, UUIDPrimaryKeyMixin, TimestampMixin):
     )
 
     call_id = Column(
-        UUID(as_uuid=True),
+        GUID(),
         ForeignKey("calls.id", ondelete="CASCADE"),
         nullable=False,
         index=True,
@@ -34,7 +33,7 @@ class Prediction(Base, UUIDPrimaryKeyMixin, TimestampMixin):
     prediction_type = Column(
         pg_enum(PredictionType, "prediction_type"), nullable=False, index=True
     )
-    payload = Column(JSONB, nullable=False)
+    payload = Column(JSONType, nullable=False)
     confidence = Column(Float, nullable=True)
     model_version = Column(Float, nullable=True)
 

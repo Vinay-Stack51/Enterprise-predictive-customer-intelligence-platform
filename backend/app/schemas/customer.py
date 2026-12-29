@@ -32,3 +32,4 @@ class CustomerRead(CustomerBase):
     model_config = ConfigDict(from_attributes=True)
 
     id: UUID
+    email: str  # allow synthetic demo domains such as `.example` on read

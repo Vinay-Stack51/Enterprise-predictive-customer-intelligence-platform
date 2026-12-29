@@ -6,6 +6,7 @@ transcripts for a call.
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, File, UploadFile, status
+from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
 from app.api.deps import get_current_user, require_roles
@@ -15,6 +16,32 @@ from app.schemas.transcript import TranscriptRead
 from app.services.transcript_service import TranscriptService
 
 router = APIRouter(prefix="/calls", tags=["transcripts"])
+
+
+class TextTranscriptRequest(BaseModel):
+    raw_text: str = Field(..., min_length=5, max_length=25000)
+    language: str = Field(default="english", max_length=50)
+
+
+@router.post(
+    "/{call_id}/transcript",
+    response_model=TranscriptRead,
+    status_code=status.HTTP_201_CREATED,
+    dependencies=[Depends(require_roles(UserRole.ADMIN, UserRole.MANAGER, UserRole.AGENT))],
+)
+def submit_call_transcript(
+    call_id: UUID,
+    payload: TextTranscriptRequest,
+    db: Session = Depends(get_db),
+) -> TranscriptRead:
+    """Submit a text conversation transcript directly for a call."""
+    service = TranscriptService(db)
+    transcript = service.create_text_transcript(
+        call_id=call_id,
+        raw_text=payload.raw_text,
+        language=payload.language,
+    )
+    return TranscriptRead.model_validate(transcript)
 
 
 @router.post(

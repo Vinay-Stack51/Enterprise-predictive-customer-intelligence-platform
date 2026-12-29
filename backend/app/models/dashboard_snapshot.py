@@ -8,10 +8,9 @@ Redis, this table acts as the materialized-view / cache substitute.
 """
 
 from sqlalchemy import Column, Date
-from sqlalchemy.dialects.postgresql import JSONB
 
 from app.core.constants import DashboardSnapshotType
-from app.db.base import Base, TimestampMixin, UUIDPrimaryKeyMixin, pg_enum
+from app.db.base import Base, JSONType, TimestampMixin, UUIDPrimaryKeyMixin, pg_enum
 
 
 class DashboardSnapshot(Base, UUIDPrimaryKeyMixin, TimestampMixin):
@@ -24,7 +23,7 @@ class DashboardSnapshot(Base, UUIDPrimaryKeyMixin, TimestampMixin):
     )
     period_start = Column(Date, nullable=False, index=True)
     period_end = Column(Date, nullable=False)
-    data = Column(JSONB, nullable=False)
+    data = Column(JSONType, nullable=False)
 
     def __repr__(self) -> str:
         return f"<DashboardSnapshot id={self.id} type={self.snapshot_type}>"

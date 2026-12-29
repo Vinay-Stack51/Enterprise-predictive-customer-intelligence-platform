@@ -28,4 +28,5 @@ class UserRead(UserBase):
     model_config = ConfigDict(from_attributes=True)
 
     id: UUID
+    email: str  # allow seeded internal domains such as `.local` on read
     is_active: bool

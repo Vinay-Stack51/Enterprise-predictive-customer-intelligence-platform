@@ -4,6 +4,7 @@ from JWT bearer tokens, and role-based access control guards.
 """
 
 from collections.abc import Callable
+from uuid import UUID
 
 import jwt
 from fastapi import Depends, HTTPException, status
@@ -46,8 +47,13 @@ def get_current_user(
     if user_id is None:
         raise credentials_exception
 
+    try:
+        user_uuid = UUID(str(user_id))
+    except ValueError:
+        raise credentials_exception from None
+
     user_repo = UserRepository(db)
-    user = user_repo.get(user_id)
+    user = user_repo.get(user_uuid)
     if user is None or not user.is_active:
         raise credentials_exception
 

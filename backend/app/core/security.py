@@ -1,30 +1,42 @@
 """
 Security utilities: password hashing and JWT access/refresh token handling.
 
-Uses passlib's bcrypt scheme for password hashing and PyJWT for token
-encode/decode. All token payloads include `sub` (user id), `role`,
-`exp`, and `type` (access|refresh) claims.
+Uses `bcrypt` directly for password hashing (avoids passlib 1.7.x vs
+bcrypt >= 4.1 incompatibilities while remaining 100% compatible with
+existing bcrypt hashes) and PyJWT for token encode/decode.
 """
 
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
+import bcrypt
 import jwt
-from passlib.context import CryptContext
 
 from app.core.config import settings
 
-_pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+def _normalize_password_bytes(plain_password: str) -> bytes:
+    """Encode password as UTF-8 and enforce bcrypt's 72-byte maximum safely."""
+    raw = plain_password.encode("utf-8")
+    return raw[:72] if len(raw) > 72 else raw
 
 
 def hash_password(plain_password: str) -> str:
     """Hash a plaintext password using bcrypt."""
-    return _pwd_context.hash(plain_password)
+    salt = bcrypt.gensalt(rounds=12)
+    hashed = bcrypt.hashpw(_normalize_password_bytes(plain_password), salt)
+    return hashed.decode("utf-8")
 
 
 def verify_password(plain_password: str, hashed_password: str) -> bool:
     """Verify a plaintext password against its bcrypt hash."""
-    return _pwd_context.verify(plain_password, hashed_password)
+    try:
+        return bcrypt.checkpw(
+            _normalize_password_bytes(plain_password),
+            hashed_password.encode("utf-8"),
+        )
+    except (ValueError, TypeError):
+        return False
 
 
 def _create_token(subject: str, role: str, token_type: str, expires_delta: timedelta) -> str:

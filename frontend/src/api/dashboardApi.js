@@ -43,3 +43,43 @@ export async function getAgentPerformance(agentId) {
   const response = await axiosClient.get(`/dashboard/agent/${agentId}/performance`);
   return response.data;
 }
+
+export async function getEnterpriseDashboard(params = {}) {
+  const response = await axiosClient.get("/intelligence/dashboard", { params });
+  return response.data;
+}
+
+export async function getCustomerSegmentation() {
+  const response = await axiosClient.get("/intelligence/segmentation");
+  return response.data;
+}
+
+export async function getChurnRiskDetails(params = {}) {
+  const response = await axiosClient.get("/intelligence/churn", { params });
+  return response.data;
+}
+
+export async function getBusinessInsights(days = 60) {
+  const response = await axiosClient.get("/intelligence/insights", { params: { days } });
+  return response.data;
+}
+
+export async function analyzeConversationText(payload) {
+  const response = await axiosClient.post("/intelligence/conversations/analyze", payload);
+  return response.data;
+}
+
+export async function getSystemStatus() {
+  const response = await axiosClient.get("/intelligence/system-status");
+  return response.data;
+}
+
+export async function loadDemoDataset() {
+  const response = await axiosClient.post("/intelligence/demo/load");
+  return response.data;
+}
+
+export async function clearDemoDataset() {
+  const response = await axiosClient.delete("/intelligence/demo/clear");
+  return response.data;
+}

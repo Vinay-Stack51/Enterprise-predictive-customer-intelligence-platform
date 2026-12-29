@@ -73,8 +73,14 @@ class AuthService:
         if payload.get("type") != "refresh":
             raise InvalidCredentialsError(detail="Invalid token type for refresh")
 
+        from uuid import UUID
+
         user_id = payload.get("sub")
-        user = self.user_repo.get(user_id)
+        try:
+            user_uuid = UUID(str(user_id))
+        except (TypeError, ValueError):
+            raise InvalidCredentialsError(detail="Invalid refresh token subject") from None
+        user = self.user_repo.get(user_uuid)
         if user is None or not user.is_active:
             raise InvalidCredentialsError(detail="User no longer active")
 

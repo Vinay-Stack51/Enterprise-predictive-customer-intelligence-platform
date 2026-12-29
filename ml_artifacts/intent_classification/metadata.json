@@ -1,0 +1,16 @@
+{
+  "model_name": "intent_classification",
+  "model_source": "tfidf_logreg_nlp",
+  "labels": [
+    "account_access",
+    "billing_inquiry",
+    "cancellation_request",
+    "complaint",
+    "feature_request",
+    "general_inquiry",
+    "refund_request",
+    "technical_support"
+  ],
+  "num_labels": 8,
+  "note": "Real TF-IDF + LogisticRegression model trained on datasets/intent_classification/processed/. Automatically superseded if DistilBERT model.pt is trained."
+}

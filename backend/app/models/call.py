@@ -1,24 +1,23 @@
 """Call ORM model — a single support call/interaction event."""
 
 from sqlalchemy import Column, ForeignKey, Integer, String
-from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import relationship
 
 from app.core.constants import CallChannel, CallStatus
-from app.db.base import Base, TimestampMixin, UUIDPrimaryKeyMixin, pg_enum
+from app.db.base import GUID, Base, TimestampMixin, UUIDPrimaryKeyMixin, pg_enum
 
 
 class Call(Base, UUIDPrimaryKeyMixin, TimestampMixin):
     __tablename__ = "calls"
 
     customer_id = Column(
-        UUID(as_uuid=True),
+        GUID(),
         ForeignKey("customers.id", ondelete="CASCADE"),
         nullable=False,
         index=True,
     )
     agent_id = Column(
-        UUID(as_uuid=True),
+        GUID(),
         ForeignKey("agents.id", ondelete="SET NULL"),
         nullable=True,
         index=True,
