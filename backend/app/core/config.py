@@ -75,12 +75,14 @@ class Settings(BaseSettings):
         return bool(self.DATABASE_URL and self.DATABASE_URL.startswith("sqlite"))
 
     # --- CORS ---
+   # --- CORS ---
     CORS_ORIGINS: List[str] = Field(
         default_factory=lambda: [
             "http://localhost:5173",
             "http://127.0.0.1:5173",
             "http://localhost:8501",
             "http://127.0.0.1:8501",
+            "https://enterprise-predictive-customer-frontend.onrender.com",
         ]
     )
 
