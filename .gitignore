@@ -1,0 +1,18 @@
+# Environment files (keep local, never commit)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Vite frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/

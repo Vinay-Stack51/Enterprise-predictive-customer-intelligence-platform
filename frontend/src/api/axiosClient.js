@@ -12,15 +12,22 @@
 
 import axios from "axios";
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "/api/v1";
+const rawBaseUrl = (import.meta.env.VITE_API_BASE_URL || "/api/v1").trim();
+const API_BASE_URL = rawBaseUrl.replace(/\/+$/, "") || "/api/v1";
+
+const AUTH_ENDPOINTS = ["/auth/login", "/auth/refresh", "/auth/register"];
 
 let accessToken = null;
 let refreshToken = null;
 let onSessionExpired = null;
 
-export function setTokens({ access_token, refresh_token }) {
-  accessToken = access_token;
-  refreshToken = refresh_token;
+function isAuthEndpoint(url = "") {
+  return AUTH_ENDPOINTS.some((endpoint) => url.includes(endpoint));
+}
+
+export function setTokens(tokens) {
+  accessToken = tokens?.access_token ?? null;
+  refreshToken = tokens?.refresh_token ?? null;
 }
 
 export function clearTokens() {
@@ -43,6 +50,7 @@ const axiosClient = axios.create({
 
 axiosClient.interceptors.request.use((config) => {
   if (accessToken) {
+    config.headers = config.headers || {};
     config.headers.Authorization = `Bearer ${accessToken}`;
   }
   return config;
@@ -55,7 +63,13 @@ axiosClient.interceptors.response.use(
   async (error) => {
     const originalRequest = error.config;
 
-    if (error.response?.status === 401 && !originalRequest._retry && refreshToken) {
+    if (
+      error.response?.status === 401 &&
+      originalRequest &&
+      !originalRequest._retry &&
+      !isAuthEndpoint(originalRequest.url) &&
+      refreshToken
+    ) {
       originalRequest._retry = true;
 
       try {
@@ -63,6 +77,9 @@ axiosClient.interceptors.response.use(
           refreshPromise = axios
             .post(`${API_BASE_URL}/auth/refresh`, { refresh_token: refreshToken })
             .then((res) => {
+              if (!res.data?.access_token) {
+                throw new Error("Invalid token refresh response");
+              }
               setTokens(res.data);
               return res.data;
             })
@@ -71,6 +88,7 @@ axiosClient.interceptors.response.use(
             });
         }
         const newTokens = await refreshPromise;
+        originalRequest.headers = originalRequest.headers || {};
         originalRequest.headers.Authorization = `Bearer ${newTokens.access_token}`;
         return axiosClient(originalRequest);
       } catch (refreshError) {

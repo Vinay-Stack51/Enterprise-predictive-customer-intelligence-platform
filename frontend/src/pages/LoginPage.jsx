@@ -18,10 +18,32 @@ export default function LoginPage() {
     setError(null);
     setIsSubmitting(true);
     try {
-      await login(email, password);
+      await login(email.trim(), password);
       navigate(redirectTo, { replace: true });
-    } catch {
-      setError("Invalid email or password. Please try again.");
+    } catch (err) {
+      const status = err?.response?.status;
+      const detail = err?.response?.data?.detail;
+      if (!err?.response) {
+        setError(
+          "Unable to reach the server. Please check your connection or try again later."
+        );
+      } else if (status === 401) {
+        setError("Invalid email or password. Please try again.");
+      } else if (status === 403) {
+        setError(
+          typeof detail === "string"
+            ? detail
+            : "Your account is inactive. Please contact an administrator."
+        );
+      } else if (status >= 500) {
+        setError("The server encountered an error. Please try again later.");
+      } else {
+        setError(
+          typeof detail === "string"
+            ? detail
+            : "Sign-in failed. Please try again."
+        );
+      }
     } finally {
       setIsSubmitting(false);
     }

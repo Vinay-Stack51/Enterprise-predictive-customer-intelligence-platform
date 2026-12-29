@@ -100,6 +100,55 @@ class TestLogin:
         )
         assert response.status_code == 401
 
+    def test_login_is_case_insensitive_and_trims_email(self, client):
+        email = f"mixedcase-{uuid.uuid4().hex[:8]}@example.com"
+        reg = client.post(
+            "/api/v1/auth/register",
+            json={
+                "email": email,
+                "full_name": "Mixed Case User",
+                "password": "SecurePass123",
+                "role": "agent",
+            },
+        )
+        assert reg.status_code == 201
+
+        response = client.post(
+            "/api/v1/auth/login",
+            data={"username": f"  {email.upper()}  ", "password": "SecurePass123"},
+        )
+        assert response.status_code == 200
+        data = response.json()
+        assert data["access_token"]
+        assert data["token_type"] == "bearer"
+
+    def test_login_then_me_returns_authenticated_user(self, client, admin_user):
+        login_res = client.post(
+            "/api/v1/auth/login",
+            data={"username": admin_user.email, "password": "AdminPass123!"},
+        )
+        assert login_res.status_code == 200
+        token = login_res.json()["access_token"]
+
+        me_res = client.get(
+            "/api/v1/auth/me",
+            headers={"Authorization": f"Bearer {token}"},
+        )
+        assert me_res.status_code == 200
+        profile = me_res.json()
+        assert profile["email"] == admin_user.email
+        assert profile["role"] == "admin"
+
+    def test_login_inactive_user_returns_403(self, client, db_session, admin_user):
+        admin_user.is_active = False
+        db_session.flush()
+
+        response = client.post(
+            "/api/v1/auth/login",
+            data={"username": admin_user.email, "password": "AdminPass123!"},
+        )
+        assert response.status_code == 403
+
 
 class TestRefresh:
     def test_refresh_with_valid_token_returns_new_tokens(self, client):

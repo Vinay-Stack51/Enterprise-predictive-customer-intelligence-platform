@@ -75,7 +75,6 @@ class Settings(BaseSettings):
         return bool(self.DATABASE_URL and self.DATABASE_URL.startswith("sqlite"))
 
     # --- CORS ---
-   # --- CORS ---
     CORS_ORIGINS: List[str] = Field(
         default_factory=lambda: [
             "http://localhost:5173",
@@ -85,6 +84,25 @@ class Settings(BaseSettings):
             "https://enterprise-predictive-customer-frontend.onrender.com",
         ]
     )
+
+    @field_validator("CORS_ORIGINS", mode="before")
+    @classmethod
+    def parse_cors_origins(cls, v):
+        if isinstance(v, str):
+            raw = v.strip()
+            if not raw:
+                return []
+            if raw.startswith("["):
+                import json
+
+                items = json.loads(raw)
+            else:
+                items = raw.split(",")
+        elif isinstance(v, list):
+            items = v
+        else:
+            return v
+        return [str(origin).strip().rstrip("/") for origin in items if str(origin).strip()]
 
     # --- ML Artifacts & Data ---
     ML_ARTIFACTS_DIR: Path = Field(default_factory=lambda: PROJECT_ROOT / "ml_artifacts")

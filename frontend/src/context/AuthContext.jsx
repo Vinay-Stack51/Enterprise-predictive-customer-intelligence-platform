@@ -24,9 +24,15 @@ export function AuthProvider({ children }) {
   const login = useCallback(async (email, password) => {
     const tokens = await loginApi(email, password);
     setTokens(tokens);
-    const currentUser = await fetchCurrentUser();
-    setUser(currentUser);
-    return currentUser;
+    try {
+      const currentUser = await fetchCurrentUser();
+      setUser(currentUser);
+      return currentUser;
+    } catch (error) {
+      clearTokens();
+      setUser(null);
+      throw error;
+    }
   }, []);
 
   const register = useCallback(async (registrationData) => {
