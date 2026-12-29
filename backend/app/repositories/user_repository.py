@@ -1,6 +1,6 @@
 """Repository for User entity, with lookup-by-email for authentication."""
 
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.models.user import User
@@ -12,5 +12,6 @@ class UserRepository(BaseRepository[User]):
         super().__init__(User, db)
 
     def get_by_email(self, email: str) -> User | None:
-        stmt = select(User).where(User.email == email)
+        normalized = email.strip().lower()
+        stmt = select(User).where(func.lower(User.email) == normalized)
         return self.db.execute(stmt).scalar_one_or_none()

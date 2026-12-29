@@ -10,18 +10,21 @@ import axiosClient from "./axiosClient";
 
 export async function login(email, password) {
   const form = new URLSearchParams();
-  form.append("username", email);
+  form.append("username", email.trim());
   form.append("password", password);
 
   const response = await axiosClient.post("/auth/login", form, {
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
   });
+  if (!response.data?.access_token) {
+    throw new Error("Login response did not include an access token.");
+  }
   return response.data;
 }
 
 export async function register({ email, password, fullName, role = "agent" }) {
   const response = await axiosClient.post("/auth/register", {
-    email,
+    email: email.trim(),
     password,
     full_name: fullName,
     role,

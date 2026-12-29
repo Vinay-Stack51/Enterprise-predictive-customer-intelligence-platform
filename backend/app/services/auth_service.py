@@ -34,13 +34,14 @@ class AuthService:
         self.user_repo = UserRepository(db)
 
     def register(self, user_in: UserCreate) -> User:
-        existing = self.user_repo.get_by_email(user_in.email)
+        normalized_email = user_in.email.strip().lower()
+        existing = self.user_repo.get_by_email(normalized_email)
         if existing is not None:
             raise AlreadyExistsError(detail="A user with this email already exists")
 
         user = self.user_repo.create(
             {
-                "email": user_in.email,
+                "email": normalized_email,
                 "hashed_password": hash_password(user_in.password),
                 "full_name": user_in.full_name,
                 "role": user_in.role,
@@ -50,7 +51,8 @@ class AuthService:
         return user
 
     def authenticate(self, email: str, password: str) -> User:
-        user = self.user_repo.get_by_email(email)
+        normalized_email = email.strip().lower()
+        user = self.user_repo.get_by_email(normalized_email)
         if user is None or not verify_password(password, user.hashed_password):
             raise InvalidCredentialsError()
         if not user.is_active:
