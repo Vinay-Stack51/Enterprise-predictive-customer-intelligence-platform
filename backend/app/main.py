@@ -6,7 +6,11 @@ a startup hook that seeds a default admin user via `init_db`.
 """
 
 from contextlib import asynccontextmanager
+import os
 
+from app.core.security import hash_password
+from app.core.constants import UserRole
+from app.models.user import User
 from fastapi import FastAPI, Request, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
@@ -24,11 +28,34 @@ logger = get_logger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     logger.info("Starting up application", extra={"environment": settings.ENVIRONMENT})
+
     db = SessionLocal()
     try:
         init_db(db)
+
+        reset_email = os.getenv("ADMIN_RESET_EMAIL", "").strip().lower()
+        reset_password = os.getenv("ADMIN_RESET_PASSWORD", "")
+
+        if reset_email and reset_password:
+            if len(reset_password) < 12:
+                raise RuntimeError("Admin reset password must be at least 12 characters.")
+
+            admin = db.query(User).filter(
+                User.email == reset_email,
+                User.role == UserRole.ADMIN
+            ).first()
+
+            if admin is None:
+                raise RuntimeError("Admin account not found for password reset.")
+
+            admin.hashed_password = hash_password(reset_password)
+            db.commit()
+
+            logger.info("Admin password reset completed.")
+
     finally:
         db.close()
+
     yield
     logger.info("Shutting down application")
 
